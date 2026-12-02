@@ -13,7 +13,7 @@
   "leader_status": {
     "rank1_ticker": "AAPL",
     "rank2_ticker": "NVDA",
-    "gap_pct": 28.0,
+    "gap_pct": 28.2,
     "overtake_detected": false,
     "gap_within_10pct": false,
     "rank2_ever_rank1": false
@@ -70,7 +70,7 @@
       "label": "1등주 전고 돌파",
       "met": false,
       "grade": "강",
-      "detail": "-2.0%"
+      "detail": "-2.1%"
     },
     {
       "id": 4,
@@ -154,8 +154,8 @@
   },
   "released_date": "2026-11-27",
   "eod_close": {
-    "nvda": 351.23,
-    "qqq": 667.23,
-    "rank2": 152.34
+    "nvda": 350.95,
+    "qqq": 666.26,
+    "rank2": 151.72
   }
 }
