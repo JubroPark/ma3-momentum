@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "rate_env": "NON_ZERO",
   "dff": 3.89,
   "dff_change_text": "동결",
@@ -47,11 +47,11 @@
   "wresbal_trillion_chg_dir": "UP",
   "treast_trillion_chg_4w": 0.01,
   "treast_trillion_chg_dir": "UP",
-  "vix": 19.26,
+  "vix": 18.68,
   "fear_greed": 62,
   "usd_krw": 1315.5,
   "market_sentiment": "위험회피",
-  "spy_ma200_label": "MA200 (-2.1%)",
+  "spy_ma200_label": "MA200 (-2.8%)",
   "history": {
     "dff": [
       3.88,
@@ -656,7 +656,6 @@
       0.8733
     ],
     "vix": [
-      16.68,
       19.03,
       19.45,
       18.39,
@@ -685,9 +684,10 @@
       26.8,
       23.81,
       21.96,
-      19.26
+      19.26,
+      18.68
     ]
   },
-  "vix_chg_20d": -1.57,
-  "vix_chg_dir": "DOWN"
+  "vix_chg_20d": 2.07,
+  "vix_chg_dir": "UP"
 }
