@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-03T13:01:31Z",
-  "update_time": "22:01 KST",
+  "as_of": "2026-12-03T13:15:55Z",
+  "update_time": "22:15 KST",
   "quote_dates": {
     "^IXIC": "2026-12-02",
     "^GSPC": "2026-12-02",
@@ -42,7 +42,7 @@
   "nasdaq": {
     "price": 24689.01,
     "change_pct": -0.45,
-    "dist_to_masam_pct": 2.8,
+    "dist_to_masam_pct": 3.09,
     "from_ath_pct": -10.5,
     "last_masam_date": "2026-11-20"
   },
@@ -158,10 +158,10 @@
     }
   },
   "live_market": {
-    "vix": 21.72,
-    "vix_chg": 18.17,
-    "usd_krw": 1321.1,
-    "usd_krw_chg": -0.48,
+    "vix": 21.52,
+    "vix_chg": 17.08,
+    "usd_krw": 1321.4,
+    "usd_krw_chg": -0.46,
     "fear_greed": 34
   }
 }
