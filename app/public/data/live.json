@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-04T17:45:53Z",
-  "update_time": "02:45 KST",
+  "as_of": "2026-12-04T18:01:36Z",
+  "update_time": "03:01 KST",
   "quote_dates": {
     "^IXIC": "2026-12-04",
     "^GSPC": "2026-12-04",
@@ -40,128 +40,128 @@
     "ABBV": "2026-12-03"
   },
   "nasdaq": {
-    "price": 24216.67,
-    "change_pct": -2.25,
-    "dist_to_masam_pct": 2.95,
-    "from_ath_pct": -12.3,
+    "price": 24181.24,
+    "change_pct": -2.39,
+    "dist_to_masam_pct": 2.94,
+    "from_ath_pct": -12.4,
     "last_masam_date": "2026-11-20"
   },
   "sp500": {
-    "price": 7310.18,
-    "change_pct": -1.29
+    "price": 7298.55,
+    "change_pct": -1.45
   },
   "dow": {
-    "price": 50998.46,
-    "change_pct": -0.31
+    "price": 50907.48,
+    "change_pct": -0.49
   },
   "rank1": {
     "ticker": "AAPL",
-    "price": 347.3,
-    "change_pct": 0.13,
+    "price": 346.79,
+    "change_pct": -0.02,
     "ath": 358.54,
     "intra_low": 343.72
   },
   "rank2": {
     "ticker": "NVDA",
-    "price": 138.21,
-    "change_pct": -8.21,
+    "price": 138.22,
+    "change_pct": -8.2,
     "ath": 239.24,
     "intra_low": 136.51
   },
   "qqq": {
-    "price": 656.05,
-    "change_pct": -2.4,
+    "price": 654.91,
+    "change_pct": -2.57,
     "ath": 759.66,
     "intra_low": 636.72
   },
   "hedges": {
-    "TLT": 80.61,
-    "IAU": 70.71,
-    "GLD": 344.87,
-    "TIP": 104.26
+    "TLT": 80.62,
+    "IAU": 70.65,
+    "GLD": 344.58,
+    "TIP": 104.25
   },
   "mcap_live": {
     "AAPL": {
-      "change_pct": 0.13
+      "change_pct": -0.02
     },
     "NVDA": {
-      "change_pct": -8.21
+      "change_pct": -8.2
     },
     "GOOGL": {
-      "change_pct": -1.7
+      "change_pct": -1.93
     },
     "MSFT": {
-      "change_pct": -3.47
+      "change_pct": -3.64
     },
     "AMZN": {
-      "change_pct": -2.21
+      "change_pct": -2.34
     },
     "TSM": {
-      "change_pct": -4.35
+      "change_pct": -4.45
     },
     "SPCX": {
-      "change_pct": -5.07
+      "change_pct": -5.05
     },
     "2222.SR": {
       "change_pct": 0.0
     },
     "TSLA": {
-      "change_pct": -3.21
+      "change_pct": -3.35
     },
     "AVGO": {
-      "change_pct": -8.36
+      "change_pct": -8.66
     },
     "ANT": {
-      "change_pct": 1.45
+      "change_pct": 1.28
     },
     "META": {
-      "change_pct": 0.68
+      "change_pct": 0.53
     },
     "LLY": {
-      "change_pct": 2.6
+      "change_pct": 2.19
     },
     "BRK-B": {
-      "change_pct": 1.2
+      "change_pct": 1.11
     },
     "WMT": {
-      "change_pct": 0.9
+      "change_pct": 0.68
     },
     "005930.KS": {
       "change_pct": -6.07
     },
     "MU": {
-      "change_pct": -5.01
+      "change_pct": -5.1
     },
     "JPM": {
-      "change_pct": -0.64
+      "change_pct": -0.77
     },
     "AMD": {
-      "change_pct": -8.77
+      "change_pct": -8.92
     },
     "V": {
-      "change_pct": 0.34
+      "change_pct": 0.22
     },
     "000660.KS": {
       "change_pct": -6.28
     },
     "XOM": {
-      "change_pct": 0.67
+      "change_pct": 0.71
     },
     "JNJ": {
-      "change_pct": 1.48
+      "change_pct": 1.19
     },
     "MA": {
-      "change_pct": 0.2
+      "change_pct": 0.06
     },
     "ASML": {
-      "change_pct": -2.54
+      "change_pct": -2.77
     }
   },
   "live_market": {
-    "vix": 20.23,
-    "vix_chg": 9.59,
-    "usd_krw": 1317.3,
-    "usd_krw_chg": -0.63,
+    "vix": 20.58,
+    "vix_chg": 11.48,
+    "usd_krw": 1317.4,
+    "usd_krw_chg": -0.62,
     "fear_greed": 41
   }
 }
