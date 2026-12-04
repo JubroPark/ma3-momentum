@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-04T21:46:23Z",
-  "update_time": "06:46 KST",
+  "as_of": "2026-12-04T22:15:10Z",
+  "update_time": "07:15 KST",
   "quote_dates": {
     "^IXIC": "2026-12-04",
     "^GSPC": "2026-12-04",
@@ -37,7 +37,7 @@
     "MA": "2026-12-04",
     "ASML": "2026-12-04",
     "ANT": "2026-12-04",
-    "ABBV": "2026-12-03"
+    "ABBV": "2026-12-04"
   },
   "nasdaq": {
     "price": 24186.78,
@@ -62,11 +62,11 @@
     "intra_low": 343.72
   },
   "rank2": {
-    "ticker": "NVDA",
-    "price": 138.81,
-    "change_pct": -7.81,
-    "ath": 239.24,
-    "intra_low": 136.51
+    "ticker": "GOOGL",
+    "price": 285.39,
+    "change_pct": -2.17,
+    "ath": 402.62,
+    "intra_low": 283.34
   },
   "qqq": {
     "price": 654.41,
@@ -84,11 +84,11 @@
     "AAPL": {
       "change_pct": -0.28
     },
-    "NVDA": {
-      "change_pct": -7.81
-    },
     "GOOGL": {
       "change_pct": -2.17
+    },
+    "NVDA": {
+      "change_pct": -7.81
     },
     "MSFT": {
       "change_pct": -3.66
@@ -105,17 +105,17 @@
     "2222.SR": {
       "change_pct": 0.0
     },
-    "TSLA": {
-      "change_pct": -3.32
-    },
-    "AVGO": {
-      "change_pct": -7.82
-    },
     "ANT": {
       "change_pct": 4.1
     },
+    "TSLA": {
+      "change_pct": -3.32
+    },
     "META": {
       "change_pct": -0.29
+    },
+    "AVGO": {
+      "change_pct": -7.82
     },
     "LLY": {
       "change_pct": 2.38
@@ -129,17 +129,17 @@
     "005930.KS": {
       "change_pct": -6.07
     },
-    "MU": {
-      "change_pct": -4.47
-    },
     "JPM": {
       "change_pct": -0.95
     },
-    "AMD": {
-      "change_pct": -8.01
+    "MU": {
+      "change_pct": -4.47
     },
     "V": {
       "change_pct": 0.15
+    },
+    "AMD": {
+      "change_pct": -8.01
     },
     "000660.KS": {
       "change_pct": -6.28
@@ -153,15 +153,15 @@
     "MA": {
       "change_pct": 0.18
     },
-    "ASML": {
-      "change_pct": -3.28
+    "ABBV": {
+      "change_pct": 1.38
     }
   },
   "live_market": {
     "vix": 21.67,
     "vix_chg": 17.39,
-    "usd_krw": 1316.9,
-    "usd_krw_chg": -0.65,
+    "usd_krw": 1318.1,
+    "usd_krw_chg": -0.57,
     "fear_greed": 40
   }
 }
