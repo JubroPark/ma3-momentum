@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-08T02:48:39Z",
-  "update_time": "11:48 KST",
+  "as_of": "2026-12-08T03:18:17Z",
+  "update_time": "12:18 KST",
   "quote_dates": {
     "^IXIC": "2026-12-07",
     "^GSPC": "2026-12-07",
@@ -42,7 +42,7 @@
   "nasdaq": {
     "price": 23826.04,
     "change_pct": -1.49,
-    "dist_to_masam_pct": 3.17,
+    "dist_to_masam_pct": 3.09,
     "from_ath_pct": -13.7,
     "last_masam_date": "2026-11-20"
   },
@@ -127,7 +127,7 @@
       "change_pct": -0.82
     },
     "005930.KS": {
-      "change_pct": -0.27
+      "change_pct": 0.22
     },
     "JPM": {
       "change_pct": -0.97
@@ -142,7 +142,7 @@
       "change_pct": -4.98
     },
     "000660.KS": {
-      "change_pct": 0.2
+      "change_pct": 0.89
     },
     "XOM": {
       "change_pct": -0.09
@@ -160,8 +160,8 @@
   "live_market": {
     "vix": 23.26,
     "vix_chg": 7.34,
-    "usd_krw": 1315.9,
-    "usd_krw_chg": -0.0,
+    "usd_krw": 1317.8,
+    "usd_krw_chg": 0.14,
     "fear_greed": 32
   }
 }
