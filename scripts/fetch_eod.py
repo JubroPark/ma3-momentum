@@ -346,6 +346,19 @@ def fetch_mcap_rankings() -> tuple:
     return results, rank1_investable
 
 
+def fetch_mcap_rankings_or_prev(prev: dict) -> tuple:
+    """(순위, 1등주, stale) — 스크래핑 실패 시 직전 mcap_daily.json 재사용.
+    ponytail: 사이트 구조 변경 하나로 마삼 판정·저점 기록까지 멈추던 것 방지(2026-12-07~09 사고).
+    직전 순위도 없으면 그대로 실패."""
+    try:
+        return (*fetch_mcap_rankings(), False)
+    except (RuntimeError, OSError) as e:
+        if not prev.get("items"):
+            raise
+        print(f"::warning::시총 순위 스크래핑 실패({e}) — 직전 순위({prev.get('as_of')}) 재사용")
+        return prev["items"], prev.get("rank1_ticker"), True
+
+
 # ── 헤지 가격 ─────────────────────────────────────────────────────────────────
 
 def fetch_hedge_prices() -> dict:
@@ -405,7 +418,7 @@ def main():
 
     # 4. mcap 순위 (투자가능 + 비USD 표시용)
     print("▶ 시가총액 순위 조회 중...")
-    rankings, rank1_investable = fetch_mcap_rankings()
+    rankings, rank1_investable, mcap_stale = fetch_mcap_rankings_or_prev(load_json(DATA / "mcap_daily.json"))
     # 전략 기준 1·2등주: 투자 가능 종목 중에서
     investable_ranked = [r for r in rankings if _is_investable(r["ticker"])]
     rank1_ticker = investable_ranked[0]["ticker"] if investable_ranked else "NVDA"
@@ -754,12 +767,13 @@ def main():
         save_json(DATA / "notifications.json", notifications)
         print(f"  알림 기록: {len(notif_events)}건 추가 (보관 {len(notifications)}건)")
 
-    # mcap_daily.json — 상위 25개 저장 (표시는 20개, 버퍼 5개)
-    save_json(DATA / "mcap_daily.json", {
-        "as_of": today.isoformat(),
-        "rank1_ticker": rank1_ticker,
-        "items": rankings[:25],
-    })
+    # mcap_daily.json — 상위 25개 저장 (표시는 20개, 버퍼 5개). 직전 순위 재사용 시엔 as_of를 오늘로 속이지 않게 저장 생략
+    if not mcap_stale:
+        save_json(DATA / "mcap_daily.json", {
+            "as_of": today.isoformat(),
+            "rank1_ticker": rank1_ticker,
+            "items": rankings[:25],
+        })
 
     # momentum_market.json (VIX 추가, FRED 필드 유지)
     existing_mm = load_json(DATA / "momentum_market.json")

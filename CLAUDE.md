@@ -19,7 +19,7 @@
 5. 어닝(불노)·팬덤/천재 CEO 10% 규칙 **제거**.
 6. 헤지 선택 **완전 자동화**(금리환경·QE + 10Y 국채금리 추세까지 자동) — v1의 "10Y 추세 제외"를 뒤집음.
 7. 데이터 정리: 섹터 ETF·RS percentile 참조유니버스 **제거**. VIX·F&G·PMI는 **경제지표 화면 표시용**으로 유지(엔진 신호 아님 / VIX·F&G는 부록 Z 옵션).
-8. 1등주 = **투자 가능 글로벌 시총 상위 큐레이트 리스트(분기 수동) 중 자동 1위**. companiesmarketcap.com 레퍼런스.
+8. 1등주 = **companiesmarketcap.com 일일 스크래핑 순위 중 투자 가능(`_is_investable`) 종목의 1위** (§4-3).
 9. 데이터 시점: **판정용 = EOD(종가) 고정 / 표시용 = 준실시간**(장중 live 배치, 무료·무서버).
 10. 시장 화면 **전략별 분리**(공유 "시장 환경" 탭 폐기).
 
@@ -42,7 +42,7 @@
 | 배치 | GitHub Actions cron — ① EOD 1일 1배치(신호) ② 장중 live 배치(표시, 5~15분) |
 | 영구 캐시 | repo JSON / Gist (공개 신호) · Vercel KV/Upstash·Supabase free (사용자별) |
 | 알림 | Web Push / VAPID (무료) |
-| 데이터 | yfinance + Stooq(가격) · FRED(금리·QE·10Y) · companiesmarketcap(분기 1등주 레퍼런스) |
+| 데이터 | yfinance + Stooq(가격) · FRED(금리·QE·10Y) · companiesmarketcap(일일 시총 순위 스크래핑) |
 | 폰트 | Pretendard (Variable, jsDelivr CDN) |
 
 **PWA 렌더링 원칙**: 서버 API 없음. PWA는 **자기 정적 JSON만 fetch**(외부 API 직접 호출 금지 → CORS·rate limit 회피). 서버 비용 0.
@@ -110,8 +110,9 @@
 
 ### 4-3. 1등주 소싱 (큐레이트 리스트)
 
-- **분기 1회 수동 갱신**: companiesmarketcap.com을 레퍼런스로, **투자 가능(미국 상장 등 실제 매수 가능) 글로벌 시총 상위 N**만 추려 큐레이트 리스트 확정. 사우디 아람코(2222.SR)·중국 A주·접근 불가 종목은 여기서 제외.
-- **일별 자동 1위 판정**: 리스트 종목들의 mcap을 **yfinance로 조회**해 1위 결정(사이트 일일 스크래핑 의존 금지 — 안정성·무료 한도·ToS 회피).
+- **(현재 구현, 2026-12-09 문서 정정)** EOD 배치가 매일 companiesmarketcap.com 메인 페이지를 스크래핑(`scrape_top_companies()`, 상위 30)해 순위를 만들고, `_is_investable()`로 사우디 아람코(2222.SR) 등 투자 불가 종목을 걸러 1·2등주를 정함. 순위 목록은 `mcap_daily.json`(상위 25)으로 저장돼 앱 시총 순위 화면에도 쓰임.
+- **스크래핑 실패 시 폴백**: `fetch_mcap_rankings_or_prev()`가 직전 `mcap_daily.json` 순위를 재사용하고 Actions에 `::warning::`만 남김 → 마삼 판정·저점 기록은 계속 진행. 이때 `mcap_daily.json`은 덮어쓰지 않음(`as_of`가 마지막 성공일로 남음 = 실패 감지 지표). 직전 순위도 없으면 기존처럼 중단. 사이트 HTML 구조 변경에 취약하므로 `as_of`가 며칠째 안 바뀌면 정규식부터 확인.
+- (초기 설계였던 "분기 수동 큐레이트 리스트 + yfinance mcap 조회, 일일 스크래핑 금지"는 미구현 — 위 구현으로 대체.)
 - 1·2등 격차·역전 판정도 동일 mcap 소스로 계산(1·2장 규칙).
 - (옵션·기본 OFF) cron이 분기 1회 `?download=csv`로 신규 진입 후보를 플래그해 수동 갱신 보조.
 
@@ -162,6 +163,8 @@
 > **야후가 최신 거래일 행을 빠뜨려 `live.json`이 하루 전 종가로 역행 (2026-11-20 확인·수정)**: 5시간 늦게 돈 예약 live 실행(02:12 UTC)에서 `history(period="5d")`에 11-19 행이 NaN도 아니고 **아예 없이** 와서, AAPL·QQQ·MSFT·헤지 등 미국 종목이 11-18 종가(AAPL 352.45, QQQ 659.51)와 11-17 대비 등락률로 덮어써짐(`^IXIC`만 정상). 07:30~08:59 KST에는 맞던 값이 뒤로 간 것. 장외 시간이라 다음 live(13:00 UTC)까지 고정됨. EOD(`masam.json`의 `eod_close`)는 정상이라 모드·구간 판정엔 영향 없었고 "현재가" 표시만 틀림. **수정**: `fetch_quote()`가 종목별 마지막 행 날짜를 `live.json`의 `quote_dates`에 저장하고, 그보다 오래된 날짜가 오면 None(→ 기존 값 폴백, 로그 "시세 역행"). 이때 같은 누락 데이터에서 나오는 `fetch_ohlc_ath()`(장중 저가·ATH)도 건너뜀. `fetch_mcap_live()`도 실패 시 null 대신 기존 `change_pct` 유지. `test_fetch_quote.py`에 회귀 테스트. 당일 `live.json`은 로컬에서 `python3 scripts/fetch_live.py` 재실행으로 정정(00e77b56). **증상 구분**: 화면 현재가가 EOD 종가와 다르면 먼저 `git show <커밋>:app/public/data/live.json`으로 시점별 값을 비교하고 실제 종가(yfinance)와 대조할 것.
 >
 > **`live.json` `rank1`의 `name`·`domain`·`si` 제거 (2026-11-20)**: 직전 `live.json` 값을 그대로 물려받아 1등주가 NVDA→AAPL로 바뀐 뒤에도 "엔비디아/nvidia.com"으로 남아 있었음. 읽는 코드가 없어 삭제(d96d0927). 화면의 종목 이름·로고는 `companies.json` 기준. **live.json에 종목 메타를 다시 넣을 땐 직전 값 상속 말고 ticker로 `companies.json`에서 조회할 것.**
+>
+> **companiesmarketcap.com 구조 변경으로 EOD 배치 3거래일 연속 실패 (2026-12-07~12-09, 9a151e6c)**: 사이트가 티커 앞 빈 `<span>`에 순위 숫자를 넣기 시작(`<span class="rank">1</span>AAPL`)해 `scrape_top_companies()` 정규식 매칭 0건 → `fetch_mcap_rankings()`가 "스크래핑 실패"로 중단. `<span[^>]*>[^<]*</span>`로 수정(빈 span·숫자 span 모두 매칭). **실패한 날의 종가는 자동 소급되지 않음** — `lowest_close` 스티키는 그날 종가로만 갱신되므로, 재실행 후 빠진 날 종가를 야후로 확인해 수동 반영할 것. 이번엔 QQQ 12-07 종가 644.16이 누락돼 `rebalancing.qqq_lowest_close`·`by_ticker.QQQ.lowest_close`를 649.73→644.16으로 정정(d074fee6). 마삼(-3%) 누락은 없었음. 재발 방지로 스크래핑 실패 시 직전 순위 재사용 폴백 추가(§4-3).
 >
 > **장중 저가(`intra_low`) 측정 시작일을 종목별 올인일로 (2026-10-14 수정)**: `fetch_live.py`가 NORMAL 모드에서 `last_allin_price.date`(공통, 최초 위기해제 올인일 07-06)부터 장중 Low 최솟값을 구해서, 종목별 재매수(2구간 회복) 이후에도 옛 올인일 이후 저가(NVDA $189.80)가 "장중 저가"로 계속 표시됐음. `by_ticker[티커].since`(위기해제 올인·재매수 때 `fetch_eod.py`가 당일로 갱신 = 종목별 최근 올인일)부터 측정하도록 변경, 없으면 공통 `date`로 폴백. CRISIS/PANIC은 기존대로 `last_masam_date`부터.
 >
