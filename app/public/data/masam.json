@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-09",
   "mode": "NORMAL",
   "rate_env": "NON_ZERO",
   "qe_active": false,
@@ -12,8 +12,8 @@
   },
   "leader_status": {
     "rank1_ticker": "AAPL",
-    "rank2_ticker": "GOOGL",
-    "gap_pct": 31.1,
+    "rank2_ticker": "MSFT",
+    "gap_pct": 31.2,
     "overtake_detected": false,
     "gap_within_10pct": false,
     "rank2_ever_rank1": false
@@ -41,8 +41,8 @@
     },
     "qqq_pct": 0,
     "nvda_lowest_close": 345.87,
-    "qqq_lowest_close": 654.41,
-    "rank2_lowest_close": 285.39
+    "qqq_lowest_close": 649.73,
+    "rank2_lowest_close": 476.88
   },
   "staking": {
     "rate_env": "NON_ZERO",
@@ -56,42 +56,42 @@
       "label": "한달+1일 무마삼",
       "met": false,
       "grade": "약",
-      "detail": "D-16"
+      "detail": "D-12"
     },
     {
       "id": 2,
       "label": "8거래일 연속 상승",
       "met": false,
       "grade": "중",
-      "detail": "0일 연속"
+      "detail": "1일 연속"
     },
     {
       "id": 3,
       "label": "1등주 전고 돌파",
       "met": false,
       "grade": "강",
-      "detail": "-3.5%"
+      "detail": "-1.3%"
     },
     {
       "id": 4,
       "label": "나스닥 전고 돌파",
       "met": false,
       "grade": "강",
-      "detail": "-12.4%"
+      "detail": "-12.9%"
     },
     {
       "id": 5,
       "label": "2구간 V자(+10%)",
       "met": false,
       "grade": "중",
-      "detail": "+6.9% (필요: +10%)"
+      "detail": "+6.2% (필요: +10%)"
     },
     {
       "id": 6,
       "label": "긴급 올인(-30%)",
       "met": false,
       "grade": "강",
-      "detail": "-12.4% (기준: -30%)"
+      "detail": "-12.9% (기준: -30%)"
     }
   ],
   "additional_buy": {
@@ -127,14 +127,14 @@
       "MSFT": {
         "allin": 492.85,
         "prev_high": 492.85,
-        "lowest_close": 492.85,
+        "lowest_close": 476.88,
         "since": "2026-11-27",
         "ever_rank1": false
       },
       "QQQ": {
         "allin": 650.99,
         "prev_high": 672.16,
-        "lowest_close": 654.41,
+        "lowest_close": 649.73,
         "since": "2026-11-27"
       },
       "NVDA": {
@@ -154,15 +154,15 @@
     },
     "nvda": 358.54,
     "nvda_prev_high": 358.54,
-    "rank2": 285.39,
-    "rank2_prev_high": 285.39,
+    "rank2": 492.85,
+    "rank2_prev_high": 492.85,
     "qqq": 650.99,
     "qqq_prev_high": 672.16
   },
   "released_date": "2026-11-27",
   "eod_close": {
-    "nvda": 345.87,
-    "qqq": 654.41,
-    "rank2": 285.39
+    "nvda": 354.05,
+    "qqq": 649.73,
+    "rank2": 476.88
   }
 }

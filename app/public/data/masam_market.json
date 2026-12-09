@@ -1,43 +1,43 @@
 {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-09",
   "rate_env": "NON_ZERO",
   "dff": 3.89,
   "dff_change_text": "동결",
   "qe_active": false,
   "walcl_trend": "DOWN",
   "walcl_trillion": 6.74,
-  "treasury_10y": 5.08,
-  "treasury_10y_prev": 5.07,
-  "treasury_10y_change": 0.01,
+  "treasury_10y": 5.01,
+  "treasury_10y_prev": 5.01,
+  "treasury_10y_change": 0.0,
   "treasury_10y_trend": "UNKNOWN",
   "dff_trend": "UNKNOWN",
-  "treasury_30y": 5.42,
-  "treasury_30y_10y_spread": 0.34,
+  "treasury_30y": 5.37,
+  "treasury_30y_10y_spread": 0.36,
   "wresbal_trillion": 2.91,
-  "dollar_index": 123.9881,
-  "inflation_expectation_5y5y": 2.1,
+  "dollar_index": 124.5892,
+  "inflation_expectation_5y5y": 2.13,
   "treast_trillion": 4.6,
   "term_premium_10y": 0.8733,
   "qe_state": "QT",
-  "treasury_10y_as_of": "2026-12-03",
-  "treasury_30y_as_of": "2026-12-03",
-  "dollar_index_as_of": "2026-11-27",
-  "inflation_expectation_5y5y_as_of": "2026-12-04",
+  "treasury_10y_as_of": "2026-12-07",
+  "treasury_30y_as_of": "2026-12-07",
+  "dollar_index_as_of": "2026-12-04",
+  "inflation_expectation_5y5y_as_of": "2026-12-08",
   "term_premium_10y_as_of": "2026-11-27",
   "walcl_trillion_as_of": "2026-12-02",
   "treast_trillion_as_of": "2026-12-02",
   "wresbal_trillion_as_of": "2026-12-02",
   "dff_chg_20d": 0.01,
   "dff_chg_dir": "UP",
-  "treasury_10y_chg_20d": 0.13,
+  "treasury_10y_chg_20d": 0.17,
   "treasury_10y_chg_dir": "UP",
-  "treasury_30y_chg_20d": 0.1,
+  "treasury_30y_chg_20d": 0.12,
   "treasury_30y_chg_dir": "UP",
-  "treasury_30y_10y_spread_chg_20d": -0.03,
+  "treasury_30y_10y_spread_chg_20d": -0.05,
   "treasury_30y_10y_spread_chg_dir": "DOWN",
-  "dollar_index_chg_20d": 2.139,
+  "dollar_index_chg_20d": 3.1909,
   "dollar_index_chg_dir": "UP",
-  "inflation_expectation_5y5y_chg_20d": -0.12,
+  "inflation_expectation_5y5y_chg_20d": -0.04,
   "inflation_expectation_5y5y_chg_dir": "DOWN",
   "term_premium_10y_chg_20d": -0.0791,
   "term_premium_10y_chg_dir": "DOWN",
@@ -47,11 +47,11 @@
   "wresbal_trillion_chg_dir": "DOWN",
   "treast_trillion_chg_4w": 0.02,
   "treast_trillion_chg_dir": "UP",
-  "vix": 21.67,
+  "vix": 22.77,
   "fear_greed": 62,
   "usd_krw": 1315.5,
   "market_sentiment": "위험회피",
-  "spy_ma200_label": "MA200 (-4.5%)",
+  "spy_ma200_label": "MA200 (-5.3%)",
   "history": {
     "dff": [
       3.88,
@@ -106,10 +106,10 @@
       3.88,
       3.88,
       3.88,
-      3.88,
-      3.88,
-      3.88,
-      3.88,
+      3.89,
+      3.89,
+      3.89,
+      3.89,
       3.89,
       3.89,
       3.89,
@@ -178,8 +178,6 @@
       6.74
     ],
     "treasury_10y": [
-      4.96,
-      4.97,
       5.0,
       5.01,
       4.94,
@@ -234,11 +232,11 @@
       4.93,
       5.06,
       5.07,
-      5.08
+      5.08,
+      5.01,
+      5.01
     ],
     "treasury_30y": [
-      5.35,
-      5.34,
       5.36,
       5.35,
       5.29,
@@ -293,11 +291,11 @@
       5.31,
       5.41,
       5.42,
-      5.42
+      5.42,
+      5.37,
+      5.37
     ],
     "treasury_30y_10y_spread": [
-      0.39,
-      0.37,
       0.36,
       0.34,
       0.35,
@@ -352,7 +350,9 @@
       0.38,
       0.35,
       0.35,
-      0.34
+      0.34,
+      0.36,
+      0.36
     ],
     "wresbal_trillion": [
       3.02,
@@ -417,10 +417,6 @@
       2.91
     ],
     "dollar_index": [
-      117.9127,
-      117.8834,
-      118.0787,
-      118.2126,
       118.6923,
       118.8822,
       118.9206,
@@ -472,11 +468,14 @@
       124.0404,
       123.9998,
       124.1034,
-      123.9881
+      123.9881,
+      124.3334,
+      124.3031,
+      124.4114,
+      124.6154,
+      124.5892
     ],
     "inflation_expectation_5y5y": [
-      2.34,
-      2.35,
       2.31,
       2.34,
       2.35,
@@ -531,7 +530,9 @@
       2.16,
       2.13,
       2.11,
-      2.1
+      2.1,
+      2.13,
+      2.13
     ],
     "treast_trillion": [
       4.2,
@@ -656,9 +657,6 @@
       0.8733
     ],
     "vix": [
-      18.39,
-      17.52,
-      16.91,
       17.2,
       19.42,
       21.15,
@@ -685,9 +683,12 @@
       19.26,
       18.38,
       18.46,
-      21.67
+      21.67,
+      23.26,
+      21.83,
+      22.77
     ]
   },
-  "vix_chg_20d": -3.97,
-  "vix_chg_dir": "DOWN"
+  "vix_chg_20d": 5.28,
+  "vix_chg_dir": "UP"
 }
