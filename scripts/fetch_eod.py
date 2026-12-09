@@ -4,6 +4,7 @@ EOD 배치 스크립트 — 미 장마감 후 1일 1회 실행
 """
 import json
 import math
+import os
 import sys
 import re
 import time
@@ -774,6 +775,10 @@ def main():
             "rank1_ticker": rank1_ticker,
             "items": rankings[:25],
         })
+    else:
+        # 워크플로가 데이터 커밋 뒤 마지막 단계에서 실패 처리 → 실패 알림 메일 발송
+        with open(os.environ.get("GITHUB_OUTPUT", os.devnull), "a") as f:
+            f.write("mcap_stale=true\n")
 
     # momentum_market.json (VIX 추가, FRED 필드 유지)
     existing_mm = load_json(DATA / "momentum_market.json")

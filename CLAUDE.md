@@ -111,7 +111,7 @@
 ### 4-3. 1등주 소싱 (큐레이트 리스트)
 
 - **(현재 구현, 2026-12-09 문서 정정)** EOD 배치가 매일 companiesmarketcap.com 메인 페이지를 스크래핑(`scrape_top_companies()`, 상위 30)해 순위를 만들고, `_is_investable()`로 사우디 아람코(2222.SR) 등 투자 불가 종목을 걸러 1·2등주를 정함. 순위 목록은 `mcap_daily.json`(상위 25)으로 저장돼 앱 시총 순위 화면에도 쓰임.
-- **스크래핑 실패 시 폴백**: `fetch_mcap_rankings_or_prev()`가 직전 `mcap_daily.json` 순위를 재사용하고 Actions에 `::warning::`만 남김 → 마삼 판정·저점 기록은 계속 진행. 이때 `mcap_daily.json`은 덮어쓰지 않음(`as_of`가 마지막 성공일로 남음 = 실패 감지 지표). 직전 순위도 없으면 기존처럼 중단. 사이트 HTML 구조 변경에 취약하므로 `as_of`가 며칠째 안 바뀌면 정규식부터 확인.
+- **스크래핑 실패 시 폴백**: `fetch_mcap_rankings_or_prev()`가 직전 `mcap_daily.json` 순위를 재사용해 마삼 판정·저점 기록·커밋·푸시 알림까지 계속 진행한 뒤, `eod.yml` 마지막 단계("시총 순위 스크래핑 실패 알림", `steps.eod.outputs.mcap_stale`)에서 `exit 1` → 워크플로 실패 메일은 그대로 옴. 이때 `mcap_daily.json`은 덮어쓰지 않음(`as_of`가 마지막 성공일로 남음 = 실패 감지 지표). 직전 순위도 없으면 기존처럼 중단. 사이트 HTML 구조 변경에 취약하므로 `as_of`가 며칠째 안 바뀌면 정규식부터 확인.
 - (초기 설계였던 "분기 수동 큐레이트 리스트 + yfinance mcap 조회, 일일 스크래핑 금지"는 미구현 — 위 구현으로 대체.)
 - 1·2등 격차·역전 판정도 동일 mcap 소스로 계산(1·2장 규칙).
 - (옵션·기본 OFF) cron이 분기 1회 `?download=csv`로 신규 진입 후보를 플래그해 수동 갱신 보조.
