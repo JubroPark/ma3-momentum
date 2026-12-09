@@ -301,7 +301,7 @@ def scrape_top_companies(n: int = 30) -> list:
     pattern = (
         r'company-logo[^>]+src="/img/company-logos/64/([^"]+?)\.png"'
         r'.*?company-name">([^<]+)</div>'
-        r'<div class="company-code"><span[^>]+></span>([^<]+)</div>'
+        r'<div class="company-code"><span[^>]*>[^<]*</span>([^<]+)</div>'
         r'.*?data-sort="(\d+)"'
     )
     matches = re.findall(pattern, html, re.DOTALL)
