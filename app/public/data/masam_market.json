@@ -11,47 +11,47 @@
   "treasury_10y_change": 0.0,
   "treasury_10y_trend": "UNKNOWN",
   "dff_trend": "UNKNOWN",
-  "treasury_30y": 5.37,
-  "treasury_30y_10y_spread": 0.36,
+  "treasury_30y": 5.38,
+  "treasury_30y_10y_spread": 0.37,
   "wresbal_trillion": 2.91,
   "dollar_index": 124.5892,
   "inflation_expectation_5y5y": 2.13,
   "treast_trillion": 4.6,
-  "term_premium_10y": 0.8733,
+  "term_premium_10y": 0.9048,
   "qe_state": "QT",
-  "treasury_10y_as_of": "2026-12-07",
-  "treasury_30y_as_of": "2026-12-07",
+  "treasury_10y_as_of": "2026-12-08",
+  "treasury_30y_as_of": "2026-12-08",
   "dollar_index_as_of": "2026-12-04",
   "inflation_expectation_5y5y_as_of": "2026-12-08",
-  "term_premium_10y_as_of": "2026-11-27",
+  "term_premium_10y_as_of": "2026-12-04",
   "walcl_trillion_as_of": "2026-12-02",
   "treast_trillion_as_of": "2026-12-02",
   "wresbal_trillion_as_of": "2026-12-02",
   "dff_chg_20d": 0.01,
   "dff_chg_dir": "UP",
-  "treasury_10y_chg_20d": 0.17,
+  "treasury_10y_chg_20d": 0.15,
   "treasury_10y_chg_dir": "UP",
   "treasury_30y_chg_20d": 0.12,
   "treasury_30y_chg_dir": "UP",
-  "treasury_30y_10y_spread_chg_20d": -0.05,
+  "treasury_30y_10y_spread_chg_20d": -0.03,
   "treasury_30y_10y_spread_chg_dir": "DOWN",
   "dollar_index_chg_20d": 3.1909,
   "dollar_index_chg_dir": "UP",
   "inflation_expectation_5y5y_chg_20d": -0.04,
   "inflation_expectation_5y5y_chg_dir": "DOWN",
-  "term_premium_10y_chg_20d": -0.0791,
-  "term_premium_10y_chg_dir": "DOWN",
+  "term_premium_10y_chg_20d": 0.006,
+  "term_premium_10y_chg_dir": "UP",
   "walcl_trillion_chg_4w": -0.01,
   "walcl_trillion_chg_dir": "DOWN",
   "wresbal_trillion_chg_4w": -0.02,
   "wresbal_trillion_chg_dir": "DOWN",
   "treast_trillion_chg_4w": 0.02,
   "treast_trillion_chg_dir": "UP",
-  "vix": 22.77,
+  "vix": 20.73,
   "fear_greed": 62,
   "usd_krw": 1315.5,
   "market_sentiment": "위험회피",
-  "spy_ma200_label": "MA200 (-5.3%)",
+  "spy_ma200_label": "MA200 (-4.7%)",
   "history": {
     "dff": [
       3.88,
@@ -105,7 +105,7 @@
       3.88,
       3.88,
       3.88,
-      3.88,
+      3.89,
       3.89,
       3.89,
       3.89,
@@ -178,7 +178,6 @@
       6.74
     ],
     "treasury_10y": [
-      5.0,
       5.01,
       4.94,
       5.01,
@@ -234,10 +233,10 @@
       5.07,
       5.08,
       5.01,
+      5.01,
       5.01
     ],
     "treasury_30y": [
-      5.36,
       5.35,
       5.29,
       5.34,
@@ -293,10 +292,10 @@
       5.42,
       5.42,
       5.37,
-      5.37
+      5.37,
+      5.38
     ],
     "treasury_30y_10y_spread": [
-      0.36,
       0.34,
       0.35,
       0.33,
@@ -352,7 +351,8 @@
       0.35,
       0.34,
       0.36,
-      0.36
+      0.36,
+      0.37
     ],
     "wresbal_trillion": [
       3.02,
@@ -597,10 +597,6 @@
       4.6
     ],
     "term_premium_10y": [
-      0.8812,
-      0.8892,
-      0.8919,
-      0.9002,
       0.9481,
       0.961,
       0.959,
@@ -653,8 +649,13 @@
       0.8888,
       0.8807,
       0.8666,
-      0.8429,
-      0.8733
+      0.8419,
+      0.873,
+      0.8753,
+      0.9126,
+      0.9265,
+      0.9325,
+      0.9048
     ],
     "vix": [
       17.2,
@@ -686,9 +687,9 @@
       21.67,
       23.26,
       21.83,
-      22.77
+      20.73
     ]
   },
-  "vix_chg_20d": 5.28,
+  "vix_chg_20d": 3.24,
   "vix_chg_dir": "UP"
 }
