@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "rate_env": "NON_ZERO",
   "dff": 3.89,
   "dff_change_text": "동결",
@@ -15,14 +15,14 @@
   "treasury_30y_10y_spread": 0.37,
   "wresbal_trillion": 2.91,
   "dollar_index": 124.5892,
-  "inflation_expectation_5y5y": 2.13,
+  "inflation_expectation_5y5y": 2.08,
   "treast_trillion": 4.6,
   "term_premium_10y": 0.9048,
   "qe_state": "QT",
   "treasury_10y_as_of": "2026-12-08",
   "treasury_30y_as_of": "2026-12-08",
   "dollar_index_as_of": "2026-12-04",
-  "inflation_expectation_5y5y_as_of": "2026-12-08",
+  "inflation_expectation_5y5y_as_of": "2026-12-09",
   "term_premium_10y_as_of": "2026-12-04",
   "walcl_trillion_as_of": "2026-12-02",
   "treast_trillion_as_of": "2026-12-02",
@@ -37,7 +37,7 @@
   "treasury_30y_10y_spread_chg_dir": "DOWN",
   "dollar_index_chg_20d": 3.1909,
   "dollar_index_chg_dir": "UP",
-  "inflation_expectation_5y5y_chg_20d": -0.04,
+  "inflation_expectation_5y5y_chg_20d": -0.11,
   "inflation_expectation_5y5y_chg_dir": "DOWN",
   "term_premium_10y_chg_20d": 0.006,
   "term_premium_10y_chg_dir": "UP",
@@ -47,7 +47,7 @@
   "wresbal_trillion_chg_dir": "DOWN",
   "treast_trillion_chg_4w": 0.02,
   "treast_trillion_chg_dir": "UP",
-  "vix": 20.73,
+  "vix": 21.42,
   "fear_greed": 62,
   "usd_krw": 1315.5,
   "market_sentiment": "위험회피",
@@ -476,7 +476,6 @@
       124.5892
     ],
     "inflation_expectation_5y5y": [
-      2.31,
       2.34,
       2.35,
       2.35,
@@ -532,7 +531,8 @@
       2.11,
       2.1,
       2.13,
-      2.13
+      2.13,
+      2.08
     ],
     "treast_trillion": [
       4.2,
@@ -658,7 +658,6 @@
       0.9048
     ],
     "vix": [
-      17.2,
       19.42,
       21.15,
       20.83,
@@ -687,9 +686,10 @@
       21.67,
       23.26,
       21.83,
-      20.73
+      20.73,
+      21.42
     ]
   },
-  "vix_chg_20d": 3.24,
+  "vix_chg_20d": 2.72,
   "vix_chg_dir": "UP"
 }
