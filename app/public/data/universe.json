@@ -1,21 +1,8 @@
 {
-  "as_of": "2026-12-09",
-  "total_screened": 2601,
-  "qualified": 158,
+  "as_of": "2026-12-10",
+  "total_screened": 2607,
+  "qualified": 155,
   "items": [
-    {
-      "symbol": "AVGO",
-      "name": "Broadcom Inc.",
-      "name_ko": "브로드컴",
-      "domain": "broadcom.com",
-      "toppick_score": 82,
-      "moat_score": 4.3,
-      "growth_score": 5.0,
-      "earnings_score": 3.0,
-      "health_score": 4.3,
-      "market_cap": 1489563549696,
-      "sector": "Technology"
-    },
     {
       "symbol": "PLTR",
       "name": "Palantir Technologies Inc.",
@@ -26,7 +13,7 @@
       "growth_score": 5.0,
       "earnings_score": 3.0,
       "health_score": 4.3,
-      "market_cap": 444359540736,
+      "market_cap": 453973442560,
       "sector": "Technology"
     },
     {
@@ -39,7 +26,7 @@
       "growth_score": 5.0,
       "earnings_score": 3.0,
       "health_score": 3.5,
-      "market_cap": 512439812096,
+      "market_cap": 504604295168,
       "sector": "Technology"
     },
     {
@@ -52,7 +39,20 @@
       "growth_score": 5.0,
       "earnings_score": 3.0,
       "health_score": 4.0,
-      "market_cap": 3135729303552,
+      "market_cap": 3207204700160,
+      "sector": "Technology"
+    },
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom Inc.",
+      "name_ko": "브로드컴",
+      "domain": "broadcom.com",
+      "toppick_score": 80,
+      "moat_score": 4.6,
+      "growth_score": 4.5,
+      "earnings_score": 3.0,
+      "health_score": 3.8,
+      "market_cap": 1510233341952,
       "sector": "Technology"
     },
     {
@@ -65,7 +65,7 @@
       "growth_score": 5.0,
       "earnings_score": 3.0,
       "health_score": 4.0,
-      "market_cap": 117946195968,
+      "market_cap": 123485503488,
       "sector": "Technology"
     },
     {
@@ -78,7 +78,7 @@
       "growth_score": 5.0,
       "earnings_score": 3.0,
       "health_score": 4.5,
-      "market_cap": 101993013248,
+      "market_cap": 106341376000,
       "sector": "Technology"
     },
     {
@@ -91,7 +91,7 @@
       "growth_score": 5.0,
       "earnings_score": 3.0,
       "health_score": 4.0,
-      "market_cap": 754901581824,
+      "market_cap": 838807257088,
       "sector": "Technology"
     },
     {
@@ -104,8 +104,21 @@
       "growth_score": 4.5,
       "earnings_score": 3.0,
       "health_score": 3.5,
-      "market_cap": 236049580032,
+      "market_cap": 239491055616,
       "sector": "Technology"
+    },
+    {
+      "symbol": "APP",
+      "name": "Applovin Corporation",
+      "name_ko": "앱러빈",
+      "domain": "applovin.com",
+      "toppick_score": 78,
+      "moat_score": 4.0,
+      "growth_score": 4.5,
+      "earnings_score": 3.0,
+      "health_score": 4.5,
+      "market_cap": 144787750912,
+      "sector": "Communication Services"
     },
     {
       "symbol": "TER",
@@ -117,7 +130,7 @@
       "growth_score": 5.0,
       "earnings_score": 3.0,
       "health_score": 2.8,
-      "market_cap": 34572263424,
+      "market_cap": 35699486720,
       "sector": "Technology"
     },
     {
@@ -130,7 +143,7 @@
       "growth_score": 4.5,
       "earnings_score": 3.0,
       "health_score": 4.0,
-      "market_cap": 111742976000,
+      "market_cap": 117956747264,
       "sector": "Technology"
     },
     {
@@ -143,7 +156,7 @@
       "growth_score": 4.5,
       "earnings_score": 3.0,
       "health_score": 2.5,
-      "market_cap": 31670511616,
+      "market_cap": 33589618688,
       "sector": "Technology"
     },
     {
@@ -156,7 +169,7 @@
       "growth_score": 5.0,
       "earnings_score": 3.0,
       "health_score": 4.5,
-      "market_cap": 5887448064,
+      "market_cap": 6177585664,
       "sector": "Basic Materials"
     },
     {
@@ -169,7 +182,7 @@
       "growth_score": 4.5,
       "earnings_score": 3.0,
       "health_score": 3.8,
-      "market_cap": 1751160848384,
+      "market_cap": 1770817454080,
       "sector": "Technology"
     },
     {
@@ -182,7 +195,7 @@
       "growth_score": 4.5,
       "earnings_score": 3.0,
       "health_score": 3.8,
-      "market_cap": 244619968512,
+      "market_cap": 246363455488,
       "sector": "Technology"
     },
     {
@@ -195,7 +208,7 @@
       "growth_score": 5.0,
       "earnings_score": 3.0,
       "health_score": 2.2,
-      "market_cap": 16902477824,
+      "market_cap": 17608923136,
       "sector": "Technology"
     },
     {
@@ -208,20 +221,7 @@
       "growth_score": 4.5,
       "earnings_score": 3.0,
       "health_score": 3.3,
-      "market_cap": 18672162816,
-      "sector": "Communication Services"
-    },
-    {
-      "symbol": "APP",
-      "name": "Applovin Corporation",
-      "name_ko": "앱러빈",
-      "domain": "applovin.com",
-      "toppick_score": 75,
-      "moat_score": 4.0,
-      "growth_score": 4.5,
-      "earnings_score": 2.5,
-      "health_score": 4.5,
-      "market_cap": 143588360192,
+      "market_cap": 18592995328,
       "sector": "Communication Services"
     },
     {
@@ -234,7 +234,7 @@
       "growth_score": 5.0,
       "earnings_score": 3.0,
       "health_score": 1.8,
-      "market_cap": 7668678656,
+      "market_cap": 8130528768,
       "sector": "Healthcare"
     },
     {
@@ -247,7 +247,7 @@
       "growth_score": 3.5,
       "earnings_score": 3.0,
       "health_score": 4.0,
-      "market_cap": 49940799488,
+      "market_cap": 49387520000,
       "sector": "Technology"
     },
     {
@@ -260,7 +260,7 @@
       "growth_score": 4.0,
       "earnings_score": 3.0,
       "health_score": 4.0,
-      "market_cap": 5044199424,
+      "market_cap": 4938457088,
       "sector": "Financial Services"
     },
     {
@@ -273,7 +273,7 @@
       "growth_score": 5.0,
       "earnings_score": 3.0,
       "health_score": 2.5,
-      "market_cap": 900858904576,
+      "market_cap": 943451340800,
       "sector": "Technology"
     },
     {
@@ -286,7 +286,7 @@
       "growth_score": 4.5,
       "earnings_score": 3.0,
       "health_score": 2.7,
-      "market_cap": 51260096512,
+      "market_cap": 51327488000,
       "sector": "Healthcare"
     },
     {
@@ -299,7 +299,7 @@
       "growth_score": 4.5,
       "earnings_score": 3.0,
       "health_score": 3.0,
-      "market_cap": 17179004928,
+      "market_cap": 17820026880,
       "sector": "Technology"
     },
     {
@@ -312,7 +312,7 @@
       "growth_score": 5.0,
       "earnings_score": 3.0,
       "health_score": 3.5,
-      "market_cap": 3365519616,
+      "market_cap": 3502505472,
       "sector": "Basic Materials"
     },
     {
@@ -325,7 +325,7 @@
       "growth_score": 4.0,
       "earnings_score": 2.5,
       "health_score": 2.8,
-      "market_cap": 1688703991808,
+      "market_cap": 1664547553280,
       "sector": "Communication Services"
     },
     {
@@ -338,7 +338,7 @@
       "growth_score": 3.5,
       "earnings_score": 3.0,
       "health_score": 3.8,
-      "market_cap": 252355952640,
+      "market_cap": 259985915904,
       "sector": "Technology"
     },
     {
@@ -351,7 +351,7 @@
       "growth_score": 5.0,
       "earnings_score": 3.0,
       "health_score": 2.0,
-      "market_cap": 19750881280,
+      "market_cap": 19830528000,
       "sector": "Technology"
     },
     {
@@ -364,7 +364,7 @@
       "growth_score": 5.0,
       "earnings_score": 3.0,
       "health_score": 2.0,
-      "market_cap": 6183912448,
+      "market_cap": 6128995328,
       "sector": "Technology"
     },
     {
@@ -377,7 +377,7 @@
       "growth_score": 4.5,
       "earnings_score": 3.0,
       "health_score": 1.5,
-      "market_cap": 5032660480,
+      "market_cap": 5272052224,
       "sector": "Technology"
     },
     {
@@ -390,7 +390,7 @@
       "growth_score": 4.5,
       "earnings_score": 3.0,
       "health_score": 2.7,
-      "market_cap": 163241164800,
+      "market_cap": 166769541120,
       "sector": "Technology"
     },
     {
@@ -403,7 +403,7 @@
       "growth_score": 4.0,
       "earnings_score": 3.0,
       "health_score": 2.5,
-      "market_cap": 63363776512,
+      "market_cap": 66217193472,
       "sector": "Technology"
     },
     {
@@ -416,7 +416,7 @@
       "growth_score": 4.0,
       "earnings_score": 2.5,
       "health_score": 3.5,
-      "market_cap": 34451505152,
+      "market_cap": 35340791808,
       "sector": "Technology"
     },
     {
@@ -429,7 +429,7 @@
       "growth_score": 4.5,
       "earnings_score": 3.0,
       "health_score": 2.4,
-      "market_cap": 31891503104,
+      "market_cap": 33148659712,
       "sector": "Technology"
     },
     {
@@ -442,7 +442,7 @@
       "growth_score": 3.5,
       "earnings_score": 3.0,
       "health_score": 4.3,
-      "market_cap": 19465390080,
+      "market_cap": 19376396288,
       "sector": "Technology"
     },
     {
@@ -455,7 +455,7 @@
       "growth_score": 5.0,
       "earnings_score": 3.0,
       "health_score": 1.8,
-      "market_cap": 8470815232,
+      "market_cap": 8712816640,
       "sector": "Healthcare"
     },
     {
@@ -468,7 +468,7 @@
       "growth_score": 5.0,
       "earnings_score": 3.0,
       "health_score": 1.5,
-      "market_cap": 1116408576,
+      "market_cap": 1152941568,
       "sector": "Technology"
     },
     {
@@ -481,7 +481,7 @@
       "growth_score": 5.0,
       "earnings_score": 1.5,
       "health_score": 4.3,
-      "market_cap": 86061719552,
+      "market_cap": 85374631936,
       "sector": "Financial Services"
     },
     {
@@ -494,7 +494,7 @@
       "growth_score": 4.5,
       "earnings_score": 3.0,
       "health_score": 2.7,
-      "market_cap": 50149384192,
+      "market_cap": 51083833344,
       "sector": "Technology"
     },
     {
@@ -507,7 +507,7 @@
       "growth_score": 4.5,
       "earnings_score": 3.0,
       "health_score": 3.5,
-      "market_cap": 3166659328,
+      "market_cap": 3162775808,
       "sector": "Financial Services"
     },
     {
@@ -520,7 +520,7 @@
       "growth_score": 5.0,
       "earnings_score": 1.5,
       "health_score": 2.2,
-      "market_cap": 10173759488,
+      "market_cap": 10539538432,
       "sector": "Healthcare"
     },
     {
@@ -533,7 +533,7 @@
       "growth_score": 3.5,
       "earnings_score": 3.0,
       "health_score": 2.8,
-      "market_cap": 7349946880,
+      "market_cap": 7099152896,
       "sector": "Technology"
     },
     {
@@ -546,20 +546,7 @@
       "growth_score": 4.5,
       "earnings_score": 3.0,
       "health_score": 1.5,
-      "market_cap": 25397696512,
-      "sector": "Technology"
-    },
-    {
-      "symbol": "BB",
-      "name": "BlackBerry Limited",
-      "name_ko": "블랙베리",
-      "domain": "blackberry.com",
-      "toppick_score": 69,
-      "moat_score": 3.7,
-      "growth_score": 4.0,
-      "earnings_score": 3.0,
-      "health_score": 2.4,
-      "market_cap": 6527798784,
+      "market_cap": 24431448064,
       "sector": "Technology"
     },
     {
@@ -572,7 +559,7 @@
       "growth_score": 4.5,
       "earnings_score": 3.0,
       "health_score": 3.5,
-      "market_cap": 3114244096,
+      "market_cap": 3150456064,
       "sector": "Financial Services"
     },
     {
@@ -585,7 +572,7 @@
       "growth_score": 3.5,
       "earnings_score": 3.0,
       "health_score": 3.3,
-      "market_cap": 461305872384,
+      "market_cap": 475340963840,
       "sector": "Technology"
     },
     {
@@ -598,7 +585,7 @@
       "growth_score": 4.5,
       "earnings_score": 3.0,
       "health_score": 2.0,
-      "market_cap": 68193722368,
+      "market_cap": 66731495424,
       "sector": "Technology"
     },
     {
@@ -611,7 +598,7 @@
       "growth_score": 3.5,
       "earnings_score": 3.0,
       "health_score": 3.0,
-      "market_cap": 8410247680,
+      "market_cap": 8775445504,
       "sector": "Technology"
     },
     {
@@ -624,7 +611,7 @@
       "growth_score": 4.5,
       "earnings_score": 3.0,
       "health_score": 2.7,
-      "market_cap": 5989697536,
+      "market_cap": 6102356992,
       "sector": "Technology"
     },
     {
@@ -637,7 +624,7 @@
       "growth_score": 5.0,
       "earnings_score": 3.0,
       "health_score": 1.5,
-      "market_cap": 1167658624,
+      "market_cap": 1193596288,
       "sector": "Financial Services"
     },
     {
@@ -650,7 +637,7 @@
       "growth_score": 4.5,
       "earnings_score": 3.0,
       "health_score": 3.0,
-      "market_cap": 68868055040,
+      "market_cap": 71247724544,
       "sector": "Industrials"
     },
     {
@@ -663,7 +650,7 @@
       "growth_score": 4.0,
       "earnings_score": 2.5,
       "health_score": 3.5,
-      "market_cap": 44662284288,
+      "market_cap": 45384409088,
       "sector": "Technology"
     },
     {
@@ -676,7 +663,7 @@
       "growth_score": 4.5,
       "earnings_score": 3.0,
       "health_score": 1.3,
-      "market_cap": 37464739840,
+      "market_cap": 37747982336,
       "sector": "Technology"
     },
     {
@@ -689,7 +676,7 @@
       "growth_score": 3.5,
       "earnings_score": 3.0,
       "health_score": 3.5,
-      "market_cap": 8068815872,
+      "market_cap": 8356987904,
       "sector": "Technology"
     },
     {
@@ -702,7 +689,7 @@
       "growth_score": 4.0,
       "earnings_score": 3.0,
       "health_score": 2.4,
-      "market_cap": 693406269440,
+      "market_cap": 724670480384,
       "sector": "Technology"
     },
     {
@@ -715,7 +702,7 @@
       "growth_score": 3.0,
       "earnings_score": 2.5,
       "health_score": 4.0,
-      "market_cap": 182036889600,
+      "market_cap": 187105411072,
       "sector": "Technology"
     },
     {
@@ -728,7 +715,7 @@
       "growth_score": 3.0,
       "earnings_score": 3.0,
       "health_score": 3.0,
-      "market_cap": 12850599936,
+      "market_cap": 12599575552,
       "sector": "Technology"
     },
     {
@@ -741,7 +728,7 @@
       "growth_score": 4.5,
       "earnings_score": 3.0,
       "health_score": 1.0,
-      "market_cap": 4964284416,
+      "market_cap": 4766019072,
       "sector": "Healthcare"
     },
     {
@@ -754,7 +741,7 @@
       "growth_score": 3.5,
       "earnings_score": 3.0,
       "health_score": 2.3,
-      "market_cap": 4013129472,
+      "market_cap": 3815031296,
       "sector": "Technology"
     },
     {
@@ -767,7 +754,7 @@
       "growth_score": 5.0,
       "earnings_score": 3.0,
       "health_score": 1.7,
-      "market_cap": 3117434880,
+      "market_cap": 3134886144,
       "sector": "Technology"
     },
     {
@@ -780,7 +767,7 @@
       "growth_score": 3.0,
       "earnings_score": 2.0,
       "health_score": 3.5,
-      "market_cap": 1268509966336,
+      "market_cap": 1253892816896,
       "sector": "Healthcare"
     },
     {
@@ -793,7 +780,7 @@
       "growth_score": 4.5,
       "earnings_score": 3.0,
       "health_score": 2.8,
-      "market_cap": 190009655296,
+      "market_cap": 190923276288,
       "sector": "Technology"
     },
     {
@@ -806,7 +793,7 @@
       "growth_score": 3.0,
       "earnings_score": 2.5,
       "health_score": 3.3,
-      "market_cap": 11798214656,
+      "market_cap": 11768940544,
       "sector": "Technology"
     },
     {
@@ -819,7 +806,7 @@
       "growth_score": 4.5,
       "earnings_score": 3.0,
       "health_score": 3.3,
-      "market_cap": 9242474496,
+      "market_cap": 9693938688,
       "sector": "Basic Materials"
     },
     {
@@ -832,7 +819,20 @@
       "growth_score": 3.5,
       "earnings_score": 3.0,
       "health_score": 3.3,
-      "market_cap": 6889943040,
+      "market_cap": 6696444416,
+      "sector": "Technology"
+    },
+    {
+      "symbol": "BB",
+      "name": "BlackBerry Limited",
+      "name_ko": "블랙베리",
+      "domain": "blackberry.com",
+      "toppick_score": 67,
+      "moat_score": 3.4,
+      "growth_score": 4.0,
+      "earnings_score": 3.0,
+      "health_score": 2.4,
+      "market_cap": 6292985856,
       "sector": "Technology"
     },
     {
@@ -845,7 +845,7 @@
       "growth_score": 4.0,
       "earnings_score": 3.0,
       "health_score": 3.7,
-      "market_cap": 6189503488,
+      "market_cap": 6265745920,
       "sector": "Energy"
     },
     {
@@ -858,7 +858,7 @@
       "growth_score": 4.0,
       "earnings_score": 2.5,
       "health_score": 2.8,
-      "market_cap": 251078361088,
+      "market_cap": 258696904704,
       "sector": "Technology"
     },
     {
@@ -871,7 +871,7 @@
       "growth_score": 3.0,
       "earnings_score": 2.0,
       "health_score": 4.0,
-      "market_cap": 135594352640,
+      "market_cap": 129169317888,
       "sector": "Technology"
     },
     {
@@ -884,7 +884,7 @@
       "growth_score": 3.0,
       "earnings_score": 3.0,
       "health_score": 3.5,
-      "market_cap": 74561830912,
+      "market_cap": 74941227008,
       "sector": "Technology"
     },
     {
@@ -897,7 +897,7 @@
       "growth_score": 4.0,
       "earnings_score": 1.5,
       "health_score": 2.8,
-      "market_cap": 13067996160,
+      "market_cap": 12997123072,
       "sector": "Technology"
     },
     {
@@ -910,7 +910,7 @@
       "growth_score": 5.0,
       "earnings_score": 3.0,
       "health_score": 1.2,
-      "market_cap": 8477738496,
+      "market_cap": 8538866176,
       "sector": "Industrials"
     },
     {
@@ -923,7 +923,7 @@
       "growth_score": 5.0,
       "earnings_score": 3.0,
       "health_score": 2.4,
-      "market_cap": 6680150016,
+      "market_cap": 6451765760,
       "sector": "Communication Services"
     },
     {
@@ -936,7 +936,7 @@
       "growth_score": 4.5,
       "earnings_score": 3.0,
       "health_score": 1.8,
-      "market_cap": 37400580096,
+      "market_cap": 37472903168,
       "sector": "Technology"
     },
     {
@@ -949,21 +949,8 @@
       "growth_score": 5.0,
       "earnings_score": 2.5,
       "health_score": 2.8,
-      "market_cap": 2311841280,
+      "market_cap": 2337946112,
       "sector": "Basic Materials"
-    },
-    {
-      "symbol": "SNPS",
-      "name": "Synopsys, Inc.",
-      "name_ko": "시놉시스",
-      "domain": "synopsys.com",
-      "toppick_score": 65,
-      "moat_score": 2.95,
-      "growth_score": 4.0,
-      "earnings_score": 3.0,
-      "health_score": 2.5,
-      "market_cap": 80450977792,
-      "sector": "Technology"
     },
     {
       "symbol": "ARGX",
@@ -975,7 +962,7 @@
       "growth_score": 4.5,
       "earnings_score": 2.0,
       "health_score": 1.0,
-      "market_cap": 74587283456,
+      "market_cap": 74924359680,
       "sector": "Healthcare"
     },
     {
@@ -988,7 +975,7 @@
       "growth_score": 4.5,
       "earnings_score": 3.0,
       "health_score": 2.3,
-      "market_cap": 6268542976,
+      "market_cap": 6246707200,
       "sector": "Consumer Cyclical"
     },
     {
@@ -1001,7 +988,7 @@
       "growth_score": 4.0,
       "earnings_score": 3.0,
       "health_score": 2.0,
-      "market_cap": 2887745024,
+      "market_cap": 2880558592,
       "sector": "Technology"
     },
     {
@@ -1014,7 +1001,7 @@
       "growth_score": 4.5,
       "earnings_score": 1.5,
       "health_score": 4.3,
-      "market_cap": 1310890368,
+      "market_cap": 1308876544,
       "sector": "Energy"
     },
     {
@@ -1027,7 +1014,7 @@
       "growth_score": 3.5,
       "earnings_score": 3.0,
       "health_score": 1.8,
-      "market_cap": 302978859008,
+      "market_cap": 309744304128,
       "sector": "Technology"
     },
     {
@@ -1040,7 +1027,7 @@
       "growth_score": 4.0,
       "earnings_score": 2.0,
       "health_score": 4.5,
-      "market_cap": 126645788672,
+      "market_cap": 129666457600,
       "sector": "Basic Materials"
     },
     {
@@ -1053,7 +1040,7 @@
       "growth_score": 3.5,
       "earnings_score": 2.5,
       "health_score": 3.3,
-      "market_cap": 18494181376,
+      "market_cap": 18943895552,
       "sector": "Energy"
     },
     {
@@ -1066,7 +1053,7 @@
       "growth_score": 5.0,
       "earnings_score": 1.5,
       "health_score": 3.5,
-      "market_cap": 11482889216,
+      "market_cap": 10848413696,
       "sector": "Energy"
     },
     {
@@ -1079,21 +1066,8 @@
       "growth_score": 3.5,
       "earnings_score": 2.5,
       "health_score": 4.3,
-      "market_cap": 10141267968,
+      "market_cap": 10108204032,
       "sector": "Energy"
-    },
-    {
-      "symbol": "HUBS",
-      "name": "HubSpot, Inc.",
-      "name_ko": "허브스팟",
-      "domain": "hubspot.com",
-      "toppick_score": 65,
-      "moat_score": 3.15,
-      "growth_score": 4.0,
-      "earnings_score": 3.0,
-      "health_score": 2.0,
-      "market_cap": 9239369728,
-      "sector": "Technology"
     },
     {
       "symbol": "ONTO",
@@ -1105,7 +1079,20 @@
       "growth_score": 4.5,
       "earnings_score": 3.0,
       "health_score": 1.9,
-      "market_cap": 8771860480,
+      "market_cap": 8854812672,
+      "sector": "Technology"
+    },
+    {
+      "symbol": "HUBS",
+      "name": "HubSpot, Inc.",
+      "name_ko": "허브스팟",
+      "domain": "hubspot.com",
+      "toppick_score": 65,
+      "moat_score": 3.15,
+      "growth_score": 4.0,
+      "earnings_score": 3.0,
+      "health_score": 2.0,
+      "market_cap": 8749540352,
       "sector": "Technology"
     },
     {
@@ -1118,7 +1105,7 @@
       "growth_score": 5.0,
       "earnings_score": 1.5,
       "health_score": 3.3,
-      "market_cap": 5624530432,
+      "market_cap": 5359545856,
       "sector": "Energy"
     },
     {
@@ -1131,7 +1118,7 @@
       "growth_score": 4.5,
       "earnings_score": 3.0,
       "health_score": 3.2,
-      "market_cap": 2339220992,
+      "market_cap": 2341741824,
       "sector": "Real Estate"
     },
     {
@@ -1144,7 +1131,7 @@
       "growth_score": 5.0,
       "earnings_score": 1.5,
       "health_score": 3.3,
-      "market_cap": 2203586560,
+      "market_cap": 2210460672,
       "sector": "Energy"
     },
     {
@@ -1157,7 +1144,7 @@
       "growth_score": 2.0,
       "earnings_score": 2.5,
       "health_score": 3.5,
-      "market_cap": 260243324928,
+      "market_cap": 260676075520,
       "sector": "Healthcare"
     },
     {
@@ -1170,7 +1157,7 @@
       "growth_score": 4.0,
       "earnings_score": 3.0,
       "health_score": 2.2,
-      "market_cap": 194071855104,
+      "market_cap": 198227312640,
       "sector": "Technology"
     },
     {
@@ -1183,7 +1170,7 @@
       "growth_score": 3.5,
       "earnings_score": 2.5,
       "health_score": 4.0,
-      "market_cap": 11471686656,
+      "market_cap": 11625600000,
       "sector": "Healthcare"
     },
     {
@@ -1196,7 +1183,7 @@
       "growth_score": 5.0,
       "earnings_score": 3.0,
       "health_score": 2.5,
-      "market_cap": 8600800256,
+      "market_cap": 9117512704,
       "sector": "Industrials"
     },
     {
@@ -1209,7 +1196,7 @@
       "growth_score": 5.0,
       "earnings_score": 3.0,
       "health_score": 0.8,
-      "market_cap": 1131622400,
+      "market_cap": 1158902528,
       "sector": "Financial Services"
     },
     {
@@ -1222,7 +1209,7 @@
       "growth_score": 4.5,
       "earnings_score": 3.0,
       "health_score": 3.2,
-      "market_cap": 39812206592,
+      "market_cap": 40579448832,
       "sector": "Industrials"
     },
     {
@@ -1235,7 +1222,7 @@
       "growth_score": 4.5,
       "earnings_score": 1.5,
       "health_score": 4.5,
-      "market_cap": 33447440384,
+      "market_cap": 34944827392,
       "sector": "Basic Materials"
     },
     {
@@ -1248,7 +1235,7 @@
       "growth_score": 3.0,
       "earnings_score": 2.5,
       "health_score": 4.3,
-      "market_cap": 29576734720,
+      "market_cap": 29486534656,
       "sector": "Technology"
     },
     {
@@ -1261,7 +1248,7 @@
       "growth_score": 4.5,
       "earnings_score": 3.0,
       "health_score": 2.2,
-      "market_cap": 18292609024,
+      "market_cap": 18342934528,
       "sector": "Energy"
     },
     {
@@ -1274,7 +1261,7 @@
       "growth_score": 5.0,
       "earnings_score": 3.0,
       "health_score": 1.5,
-      "market_cap": 7284622848,
+      "market_cap": 7255049216,
       "sector": "Consumer Defensive"
     },
     {
@@ -1287,7 +1274,7 @@
       "growth_score": 4.5,
       "earnings_score": 2.5,
       "health_score": 3.7,
-      "market_cap": 6251899392,
+      "market_cap": 6414606848,
       "sector": "Basic Materials"
     },
     {
@@ -1300,8 +1287,21 @@
       "growth_score": 5.0,
       "earnings_score": 3.0,
       "health_score": 1.2,
-      "market_cap": 1078491520,
+      "market_cap": 1092350592,
       "sector": "Real Estate"
+    },
+    {
+      "symbol": "ABNB",
+      "name": "Airbnb, Inc.",
+      "name_ko": "에어비앤비",
+      "domain": "airbnb.com",
+      "toppick_score": 63,
+      "moat_score": 4.45,
+      "growth_score": 3.0,
+      "earnings_score": 2.0,
+      "health_score": 3.0,
+      "market_cap": 113130389504,
+      "sector": "Consumer Cyclical"
     }
   ]
 }
