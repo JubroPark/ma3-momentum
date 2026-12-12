@@ -214,7 +214,7 @@
         "earnings_score": 3.0,
         "health_score": 4.3,
         "eps_revision": "UP_STRONG",
-        "peg": 0.82,
+        "peg": 0.84,
         "steps_count": 6,
         "steps_list": [
           true,
@@ -305,7 +305,7 @@
         "earnings_score": 3.0,
         "health_score": 4.3,
         "eps_revision": "UP_STRONG",
-        "peg": 0.53,
+        "peg": 0.45,
         "steps_count": 6,
         "steps_list": [
           true,
@@ -349,7 +349,7 @@
         "earnings_score": 3.0,
         "health_score": 4.0,
         "eps_revision": "UP_STRONG",
-        "peg": 0.39,
+        "peg": 0.42,
         "steps_count": 4,
         "steps_list": [
           false,
@@ -1016,7 +1016,7 @@
         "earnings_score": 2.0,
         "health_score": 4.0,
         "eps_revision": "UP_STRONG",
-        "peg": 1.4,
+        "peg": 1.46,
         "steps_count": 6,
         "steps_list": [
           true,
@@ -1154,7 +1154,7 @@
         "earnings_score": 2.5,
         "health_score": 3.0,
         "eps_revision": "UP_STRONG",
-        "peg": 0.48,
+        "peg": 0.49,
         "steps_count": 5,
         "steps_list": [
           false,
@@ -1286,7 +1286,7 @@
         "earnings_score": 2.0,
         "health_score": 2.8,
         "eps_revision": "UP_STRONG",
-        "peg": 0.92,
+        "peg": 0.91,
         "steps_count": 6,
         "steps_list": [
           true,
@@ -2621,7 +2621,7 @@
         "earnings_score": 1.5,
         "health_score": 4.3,
         "eps_revision": "UP",
-        "peg": 0.87,
+        "peg": 0.89,
         "steps_count": 4,
         "steps_list": [
           false,
@@ -2650,7 +2650,7 @@
       "trailing_stop_line": 23.73,
       "horizontal_support": 26.89,
       "cooldown_until": null,
-      "toppick_score": 48,
+      "toppick_score": 51,
       "metrics": {
         "price": 16.14,
         "ma50": 18.57,
@@ -2662,9 +2662,9 @@
         "vol20ma": 1347753,
         "vol_ratio": 1.19,
         "growth_score": 1.5,
-        "earnings_score": 1.0,
+        "earnings_score": 1.5,
         "health_score": 4.0,
-        "eps_revision": "UP",
+        "eps_revision": "UP_STRONG",
         "peg": null,
         "steps_count": 3,
         "steps_list": [
@@ -3131,7 +3131,7 @@
       "name": "Frontline Plc",
       "name_ko": "프론트라인",
       "domain": "frontlineplc.cy",
-      "status": "REMOVED",
+      "status": "WATCH",
       "moat_score": 3.1,
       "avg_price": null,
       "weight": 0.0,
@@ -3167,7 +3167,7 @@
         ]
       },
       "next_action": "HOLD",
-      "reason": "REMOVED 상태 유지",
+      "reason": "RED 국면 — 신규 매수 차단",
       "weight_note": ""
     },
     {
@@ -3338,7 +3338,7 @@
         "earnings_score": 1.5,
         "health_score": 1.5,
         "eps_revision": "UP",
-        "peg": 0.96,
+        "peg": 0.99,
         "steps_count": 3,
         "steps_list": [
           false,
@@ -3426,7 +3426,7 @@
         "earnings_score": 3.0,
         "health_score": 2.1,
         "eps_revision": "UP_STRONG",
-        "peg": 0.65,
+        "peg": 0.67,
         "steps_count": 3,
         "steps_list": [
           true,
@@ -3722,7 +3722,7 @@
       "trailing_stop_line": 24.79,
       "horizontal_support": 28.5,
       "cooldown_until": null,
-      "toppick_score": 47,
+      "toppick_score": 44,
       "metrics": {
         "price": 24.16,
         "ma50": 24.59,
@@ -3734,10 +3734,10 @@
         "vol20ma": 1520265,
         "vol_ratio": 1.84,
         "growth_score": 3.0,
-        "earnings_score": 2.0,
+        "earnings_score": 1.5,
         "health_score": 1.7,
-        "eps_revision": "UP_STRONG",
-        "peg": 0.34,
+        "eps_revision": "UP",
+        "peg": 0.33,
         "steps_count": 3,
         "steps_list": [
           false,
@@ -4497,7 +4497,7 @@
         "earnings_score": 2.5,
         "health_score": 1.7,
         "eps_revision": "UP_STRONG",
-        "peg": 0.34,
+        "peg": 0.35,
         "steps_count": 4,
         "steps_list": [
           false,
@@ -4570,7 +4570,7 @@
       "trailing_stop_line": 51.91,
       "horizontal_support": 45.79,
       "cooldown_until": null,
-      "toppick_score": 53,
+      "toppick_score": 56,
       "metrics": {
         "price": 34.62,
         "ma50": 39.06,
@@ -4582,17 +4582,17 @@
         "vol20ma": 6298830,
         "vol_ratio": 0.57,
         "growth_score": 3.5,
-        "earnings_score": 1.5,
+        "earnings_score": 2.0,
         "health_score": 3.5,
-        "eps_revision": "DOWN",
+        "eps_revision": "UP",
         "peg": 0.1,
-        "steps_count": 1,
+        "steps_count": 2,
         "steps_list": [
           false,
           false,
           false,
           true,
-          false,
+          true,
           false
         ]
       },
@@ -4717,7 +4717,7 @@
         "earnings_score": 3.0,
         "health_score": 3.0,
         "eps_revision": "UP_STRONG",
-        "peg": 0.17,
+        "peg": 0.18,
         "steps_count": 2,
         "steps_list": [
           false,
@@ -5069,7 +5069,7 @@
         "earnings_score": 1.0,
         "health_score": 3.5,
         "eps_revision": "DOWN",
-        "peg": 0.55,
+        "peg": 0.51,
         "steps_count": 2,
         "steps_list": [
           false,
@@ -5186,7 +5186,7 @@
       "trailing_stop_line": 127.91,
       "horizontal_support": 113.04,
       "cooldown_until": null,
-      "toppick_score": 47,
+      "toppick_score": 50,
       "metrics": {
         "price": 133.46,
         "ma50": 129.89,
@@ -5198,17 +5198,17 @@
         "vol20ma": 1827400,
         "vol_ratio": 0.76,
         "growth_score": 3.5,
-        "earnings_score": 0.5,
+        "earnings_score": 1.0,
         "health_score": 2.0,
-        "eps_revision": "DOWN",
-        "peg": 2.3,
-        "steps_count": 3,
+        "eps_revision": "UP",
+        "peg": 2.46,
+        "steps_count": 4,
         "steps_list": [
           true,
           false,
           true,
           false,
-          false,
+          true,
           true
         ]
       },
@@ -5248,7 +5248,7 @@
         "earnings_score": 1.5,
         "health_score": 3.5,
         "eps_revision": "UP",
-        "peg": 0.8,
+        "peg": 0.82,
         "steps_count": 3,
         "steps_list": [
           false,
@@ -5321,7 +5321,7 @@
       "trailing_stop_line": 18.95,
       "horizontal_support": 16.98,
       "cooldown_until": null,
-      "toppick_score": 56,
+      "toppick_score": 59,
       "metrics": {
         "price": 12.67,
         "ma50": 14.16,
@@ -5332,7 +5332,7 @@
         "dist_to_stop_pct": -49.6,
         "vol20ma": 36265930,
         "vol_ratio": 0.82,
-        "growth_score": 4.5,
+        "growth_score": 5.0,
         "earnings_score": 1.5,
         "health_score": 2.7,
         "eps_revision": "UP_STRONG",
@@ -5497,7 +5497,7 @@
       "trailing_stop_line": 171.97,
       "horizontal_support": 169.64,
       "cooldown_until": null,
-      "toppick_score": 62,
+      "toppick_score": 65,
       "metrics": {
         "price": 143.75,
         "ma50": 172.28,
@@ -5509,17 +5509,17 @@
         "vol20ma": 1629810,
         "vol_ratio": 0.71,
         "growth_score": 4.0,
-        "earnings_score": 1.5,
+        "earnings_score": 2.0,
         "health_score": 4.5,
-        "eps_revision": "DOWN",
+        "eps_revision": "UP",
         "peg": 0.31,
-        "steps_count": 3,
+        "steps_count": 4,
         "steps_list": [
           true,
           false,
           true,
           true,
-          false,
+          true,
           false
         ]
       },
@@ -5556,7 +5556,7 @@
         "earnings_score": 1.5,
         "health_score": 3.2,
         "eps_revision": "UP_STRONG",
-        "peg": 1.15,
+        "peg": 1.13,
         "steps_count": 2,
         "steps_list": [
           false,
@@ -5912,7 +5912,7 @@
         "earnings_score": 1.5,
         "health_score": 4.5,
         "eps_revision": "UP",
-        "peg": 1.61,
+        "peg": 1.72,
         "steps_count": 4,
         "steps_list": [
           false,
@@ -6639,7 +6639,7 @@
         "earnings_score": 2.5,
         "health_score": 0.8,
         "eps_revision": "UP_STRONG",
-        "peg": 0.5,
+        "peg": 0.48,
         "steps_count": 3,
         "steps_list": [
           false,
@@ -6903,7 +6903,7 @@
         "earnings_score": 3.0,
         "health_score": 3.7,
         "eps_revision": "UP_STRONG",
-        "peg": 0.81,
+        "peg": 0.83,
         "steps_count": 3,
         "steps_list": [
           true,
@@ -7123,7 +7123,7 @@
         "earnings_score": 2.0,
         "health_score": 3.5,
         "eps_revision": "UP_STRONG",
-        "peg": 0.52,
+        "peg": 0.55,
         "steps_count": 4,
         "steps_list": [
           false,
@@ -7167,7 +7167,7 @@
         "earnings_score": 3.0,
         "health_score": 0.9,
         "eps_revision": "UP_STRONG",
-        "peg": 0.51,
+        "peg": 0.45,
         "steps_count": 4,
         "steps_list": [
           true,
@@ -7800,7 +7800,7 @@
         "earnings_score": 3.0,
         "health_score": 2.5,
         "eps_revision": "UP_STRONG",
-        "peg": 0.49,
+        "peg": 0.59,
         "steps_count": 4,
         "steps_list": [
           false,
@@ -7844,7 +7844,7 @@
         "earnings_score": 1.5,
         "health_score": 2.8,
         "eps_revision": "DOWN",
-        "peg": 0.06,
+        "peg": 0.07,
         "steps_count": 3,
         "steps_list": [
           false,
@@ -8084,7 +8084,7 @@
       "name": "Penguin Solutions, Inc.",
       "name_ko": "펭귄 솔루션스",
       "domain": "penguinsolutions.com",
-      "status": "WATCH",
+      "status": "REMOVED",
       "moat_score": 1.85,
       "avg_price": null,
       "weight": 0.0,
@@ -8120,7 +8120,7 @@
         ]
       },
       "next_action": "HOLD",
-      "reason": "RED 국면 — 신규 매수 차단",
+      "reason": "REMOVED 상태 유지",
       "weight_note": ""
     },
     {
@@ -8216,7 +8216,7 @@
       "name": "Alnylam Pharmaceuticals, Inc.",
       "name_ko": "앨나일램 파마슈티컬스",
       "domain": "alnylam.com",
-      "status": "WATCH",
+      "status": "REMOVED",
       "moat_score": 4.15,
       "avg_price": null,
       "weight": 0.0,
@@ -8252,7 +8252,7 @@
         ]
       },
       "next_action": "HOLD",
-      "reason": "RED 국면 — 신규 매수 차단",
+      "reason": "REMOVED 상태 유지",
       "weight_note": ""
     },
     {
@@ -8304,7 +8304,7 @@
       "name": "Antero Midstream Corporation",
       "name_ko": "앤테로 미드스트림",
       "domain": "anteromidstream.com",
-      "status": "REMOVED",
+      "status": "WATCH",
       "moat_score": 3.4,
       "avg_price": null,
       "weight": 0.0,
@@ -8340,7 +8340,7 @@
         ]
       },
       "next_action": "HOLD",
-      "reason": "REMOVED 상태 유지",
+      "reason": "RED 국면 — 신규 매수 차단",
       "weight_note": ""
     },
     {
@@ -8372,7 +8372,7 @@
         "earnings_score": 3.0,
         "health_score": 2.3,
         "eps_revision": "UP_STRONG",
-        "peg": 0.37,
+        "peg": 0.33,
         "steps_count": 5,
         "steps_list": [
           false,
@@ -8592,7 +8592,7 @@
         "earnings_score": 3.0,
         "health_score": 2.0,
         "eps_revision": "UP_STRONG",
-        "peg": 0.26,
+        "peg": 0.25,
         "steps_count": 4,
         "steps_list": [
           true,
@@ -8788,7 +8788,7 @@
       "name": "Royal Gold, Inc.",
       "name_ko": "로얄 골드",
       "domain": "royalgold.com",
-      "status": "WATCH",
+      "status": "REMOVED",
       "moat_score": 2.7,
       "avg_price": null,
       "weight": 0.0,
@@ -8812,7 +8812,7 @@
         "earnings_score": 2.5,
         "health_score": 4.0,
         "eps_revision": "UP_STRONG",
-        "peg": 0.65,
+        "peg": 0.64,
         "steps_count": 4,
         "steps_list": [
           true,
@@ -8824,7 +8824,7 @@
         ]
       },
       "next_action": "HOLD",
-      "reason": "RED 국면 — 신규 매수 차단",
+      "reason": "REMOVED 상태 유지",
       "weight_note": ""
     },
     {
@@ -8876,7 +8876,7 @@
       "name": "Vericel Corporation",
       "name_ko": "베리셀",
       "domain": "vcel.com",
-      "status": "WATCH",
+      "status": "REMOVED",
       "moat_score": 2.75,
       "avg_price": null,
       "weight": 0.0,
@@ -8912,7 +8912,7 @@
         ]
       },
       "next_action": "HOLD",
-      "reason": "RED 국면 — 신규 매수 차단",
+      "reason": "REMOVED 상태 유지",
       "weight_note": ""
     },
     {
@@ -9052,7 +9052,7 @@
       "name": "Life360, Inc.",
       "name_ko": "라이프360",
       "domain": "intl.life360.com",
-      "status": "WATCH",
+      "status": "REMOVED",
       "moat_score": 3.65,
       "avg_price": null,
       "weight": 0.0,
@@ -9088,7 +9088,7 @@
         ]
       },
       "next_action": "HOLD",
-      "reason": "RED 국면 — 신규 매수 차단",
+      "reason": "REMOVED 상태 유지",
       "weight_note": ""
     },
     {
@@ -9096,7 +9096,7 @@
       "name": "Ubiquiti Inc.",
       "name_ko": "유비퀴티",
       "domain": "ui.com",
-      "status": "REMOVED",
+      "status": "WATCH",
       "moat_score": 3.6,
       "avg_price": null,
       "weight": 0.0,
@@ -9120,7 +9120,7 @@
         "earnings_score": 2.5,
         "health_score": 3.5,
         "eps_revision": "UP_STRONG",
-        "peg": 0.76,
+        "peg": 0.75,
         "steps_count": 6,
         "steps_list": [
           true,
@@ -9132,7 +9132,7 @@
         ]
       },
       "next_action": "HOLD",
-      "reason": "REMOVED 상태 유지",
+      "reason": "RED 국면 — 신규 매수 차단",
       "weight_note": ""
     },
     {
@@ -9235,7 +9235,7 @@
       "name": "Paycom Software, Inc.",
       "name_ko": "페이콤 소프트웨어",
       "domain": "paycom.com",
-      "status": "REMOVED",
+      "status": "WATCH",
       "moat_score": 4.6,
       "avg_price": null,
       "weight": 0.0,
@@ -9259,7 +9259,7 @@
         "earnings_score": 2.5,
         "health_score": 3.3,
         "eps_revision": "UP_STRONG",
-        "peg": 0.43,
+        "peg": 0.45,
         "steps_count": 5,
         "steps_list": [
           false,
@@ -9271,7 +9271,7 @@
         ]
       },
       "next_action": "HOLD",
-      "reason": "REMOVED 상태 유지",
+      "reason": "RED 국면 — 신규 매수 차단",
       "weight_note": ""
     },
     {
@@ -9455,7 +9455,7 @@
       "name": "Everpure, Inc.",
       "name_ko": "에버퓨어",
       "domain": "everpuredata.com",
-      "status": "REMOVED",
+      "status": "WATCH",
       "moat_score": 3.45,
       "avg_price": null,
       "weight": 0.0,
@@ -9479,7 +9479,7 @@
         "earnings_score": 3.0,
         "health_score": 1.3,
         "eps_revision": "UP_STRONG",
-        "peg": 1.56,
+        "peg": 1.49,
         "steps_count": 4,
         "steps_list": [
           true,
@@ -9491,7 +9491,7 @@
         ]
       },
       "next_action": "HOLD",
-      "reason": "REMOVED 상태 유지",
+      "reason": "RED 국면 — 신규 매수 차단",
       "weight_note": ""
     },
     {
@@ -9611,7 +9611,7 @@
         "earnings_score": 3.0,
         "health_score": 1.5,
         "eps_revision": "UP_STRONG",
-        "peg": 0.05,
+        "peg": 0.04,
         "steps_count": 5,
         "steps_list": [
           true,
@@ -9675,7 +9675,7 @@
       "name": "Box, Inc.",
       "name_ko": "박스",
       "domain": "box.com",
-      "status": "REMOVED",
+      "status": "WATCH",
       "moat_score": 3.5,
       "avg_price": null,
       "weight": 0.0,
@@ -9699,7 +9699,7 @@
         "earnings_score": 3.0,
         "health_score": 3.3,
         "eps_revision": "UP_STRONG",
-        "peg": 0.25,
+        "peg": 0.24,
         "steps_count": 5,
         "steps_list": [
           false,
@@ -9711,7 +9711,7 @@
         ]
       },
       "next_action": "HOLD",
-      "reason": "REMOVED 상태 유지",
+      "reason": "RED 국면 — 신규 매수 차단",
       "weight_note": ""
     }
   ]
