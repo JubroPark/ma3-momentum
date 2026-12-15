@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "rate_env": "NON_ZERO",
   "dff": 4.14,
   "dff_change_text": "인상",
@@ -22,7 +22,7 @@
   "treasury_10y_as_of": "2026-12-11",
   "treasury_30y_as_of": "2026-12-11",
   "dollar_index_as_of": "2026-12-11",
-  "inflation_expectation_5y5y_as_of": "2026-12-11",
+  "inflation_expectation_5y5y_as_of": "2026-12-14",
   "term_premium_10y_as_of": "2026-12-04",
   "walcl_trillion_as_of": "2026-12-09",
   "treast_trillion_as_of": "2026-12-09",
@@ -37,7 +37,7 @@
   "treasury_30y_10y_spread_chg_dir": "UP",
   "dollar_index_chg_20d": 2.6169,
   "dollar_index_chg_dir": "UP",
-  "inflation_expectation_5y5y_chg_20d": -0.08,
+  "inflation_expectation_5y5y_chg_20d": -0.09,
   "inflation_expectation_5y5y_chg_dir": "DOWN",
   "term_premium_10y_chg_20d": 0.006,
   "term_premium_10y_chg_dir": "UP",
@@ -47,11 +47,11 @@
   "wresbal_trillion_chg_dir": "UP",
   "treast_trillion_chg_4w": 0.01,
   "treast_trillion_chg_dir": "UP",
-  "vix": 24.61,
+  "vix": 25.22,
   "fear_greed": 62,
   "usd_krw": 1315.5,
   "market_sentiment": "위험회피",
-  "spy_ma200_label": "MA200 (-8.0%)",
+  "spy_ma200_label": "MA200 (-7.9%)",
   "history": {
     "dff": [
       3.88,
@@ -476,7 +476,6 @@
       125.1602
     ],
     "inflation_expectation_5y5y": [
-      2.35,
       2.34,
       2.36,
       2.33,
@@ -532,6 +531,7 @@
       2.13,
       2.08,
       2.12,
+      2.09,
       2.09
     ],
     "treast_trillion": [
@@ -658,7 +658,6 @@
       0.9048
     ],
     "vix": [
-      20.83,
       16.61,
       28.18,
       25.64,
@@ -687,9 +686,10 @@
       20.73,
       26.23,
       23.25,
-      24.61
+      24.61,
+      25.22
     ]
   },
-  "vix_chg_20d": 1.7,
-  "vix_chg_dir": "UP"
+  "vix_chg_20d": -0.24,
+  "vix_chg_dir": "DOWN"
 }

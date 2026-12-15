@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "mode": "CRISIS",
   "rate_env": "NON_ZERO",
   "qe_active": false,
@@ -13,7 +13,7 @@
   "leader_status": {
     "rank1_ticker": "AAPL",
     "rank2_ticker": "GOOGL",
-    "gap_pct": 33.1,
+    "gap_pct": 32.6,
     "overtake_detected": false,
     "gap_within_10pct": false,
     "rank2_ever_rank1": false
@@ -56,21 +56,21 @@
       "label": "한달+1일 무마삼",
       "met": false,
       "grade": "약",
-      "detail": "D-28"
+      "detail": "D-27"
     },
     {
       "id": 2,
       "label": "8거래일 연속 상승",
       "met": false,
       "grade": "중",
-      "detail": "0일 연속"
+      "detail": "1일 연속"
     },
     {
       "id": 3,
       "label": "1등주 전고 돌파",
       "met": false,
       "grade": "강",
-      "detail": "-7.2%"
+      "detail": "-8.3%"
     },
     {
       "id": 4,
@@ -161,8 +161,8 @@
   },
   "released_date": "2026-11-27",
   "eod_close": {
-    "nvda": 332.67,
-    "qqq": 631.8,
-    "rank2": 266.59
+    "nvda": 328.77,
+    "qqq": 632.2,
+    "rank2": 265.56
   }
 }
