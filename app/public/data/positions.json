@@ -214,7 +214,7 @@
         "earnings_score": 3.0,
         "health_score": 4.3,
         "eps_revision": "UP_STRONG",
-        "peg": 0.83,
+        "peg": 0.85,
         "steps_count": 6,
         "steps_list": [
           true,
@@ -881,7 +881,7 @@
         "earnings_score": 3.0,
         "health_score": 3.0,
         "eps_revision": "UP_STRONG",
-        "peg": 0.38,
+        "peg": 0.37,
         "steps_count": 5,
         "steps_list": [
           true,
@@ -1016,7 +1016,7 @@
         "earnings_score": 2.0,
         "health_score": 4.0,
         "eps_revision": "UP_STRONG",
-        "peg": 1.44,
+        "peg": 1.47,
         "steps_count": 6,
         "steps_list": [
           true,
@@ -1286,7 +1286,7 @@
         "earnings_score": 2.0,
         "health_score": 2.8,
         "eps_revision": "UP_STRONG",
-        "peg": 0.93,
+        "peg": 0.91,
         "steps_count": 6,
         "steps_list": [
           true,
@@ -3275,7 +3275,7 @@
       "trailing_stop_line": 20.93,
       "horizontal_support": 17.7,
       "cooldown_until": null,
-      "toppick_score": 56,
+      "toppick_score": 59,
       "metrics": {
         "price": 24.94,
         "ma50": 23.55,
@@ -3287,17 +3287,17 @@
         "vol20ma": 3595425,
         "vol_ratio": 1.68,
         "growth_score": 4.0,
-        "earnings_score": 1.5,
+        "earnings_score": 2.0,
         "health_score": 2.1,
-        "eps_revision": "DOWN",
+        "eps_revision": "UP",
         "peg": 0.02,
-        "steps_count": 4,
+        "steps_count": 5,
         "steps_list": [
           true,
           false,
           true,
           true,
-          false,
+          true,
           true
         ]
       },
@@ -3334,7 +3334,7 @@
         "earnings_score": 1.5,
         "health_score": 1.5,
         "eps_revision": "UP",
-        "peg": 1.0,
+        "peg": 0.99,
         "steps_count": 3,
         "steps_list": [
           false,
@@ -3422,7 +3422,7 @@
         "earnings_score": 3.0,
         "health_score": 2.1,
         "eps_revision": "UP_STRONG",
-        "peg": 0.66,
+        "peg": 0.64,
         "steps_count": 3,
         "steps_list": [
           true,
@@ -3718,7 +3718,7 @@
       "trailing_stop_line": 24.79,
       "horizontal_support": 28.5,
       "cooldown_until": null,
-      "toppick_score": 47,
+      "toppick_score": 44,
       "metrics": {
         "price": 22.85,
         "ma50": 24.62,
@@ -3730,9 +3730,9 @@
         "vol20ma": 1807645,
         "vol_ratio": 2.53,
         "growth_score": 3.0,
-        "earnings_score": 2.0,
+        "earnings_score": 1.5,
         "health_score": 1.7,
-        "eps_revision": "UP_STRONG",
+        "eps_revision": "UP",
         "peg": 0.32,
         "steps_count": 2,
         "steps_list": [
@@ -4226,7 +4226,7 @@
         "earnings_score": 1.0,
         "health_score": 1.7,
         "eps_revision": "NEUTRAL",
-        "peg": 0.76,
+        "peg": 0.78,
         "steps_count": 2,
         "steps_list": [
           true,
@@ -4493,7 +4493,7 @@
         "earnings_score": 2.5,
         "health_score": 1.7,
         "eps_revision": "UP_STRONG",
-        "peg": 0.35,
+        "peg": 0.36,
         "steps_count": 5,
         "steps_list": [
           false,
@@ -4610,7 +4610,7 @@
       "trailing_stop_line": 43.55,
       "horizontal_support": 29.49,
       "cooldown_until": null,
-      "toppick_score": 30,
+      "toppick_score": 33,
       "metrics": {
         "price": 26.99,
         "ma50": 29.34,
@@ -4622,17 +4622,17 @@
         "vol20ma": 4759300,
         "vol_ratio": 0.8,
         "growth_score": 1.0,
-        "earnings_score": 0.0,
+        "earnings_score": 0.5,
         "health_score": 3.0,
-        "eps_revision": "DOWN",
+        "eps_revision": "UP",
         "peg": null,
-        "steps_count": 1,
+        "steps_count": 2,
         "steps_list": [
           false,
           false,
           false,
           true,
-          false,
+          true,
           false
         ]
       },
@@ -4915,7 +4915,7 @@
       "weight": 0.0,
       "deployed_tranches": [],
       "recent_high": 164.54,
-      "trailing_stop_line": 131.63,
+      "trailing_stop_line": 131.64,
       "horizontal_support": 113.8,
       "cooldown_until": null,
       "toppick_score": 53,
@@ -5065,7 +5065,7 @@
         "earnings_score": 1.0,
         "health_score": 3.5,
         "eps_revision": "DOWN",
-        "peg": 0.52,
+        "peg": 0.5,
         "steps_count": 1,
         "steps_list": [
           false,
@@ -5182,7 +5182,7 @@
       "trailing_stop_line": 131.78,
       "horizontal_support": 113.04,
       "cooldown_until": null,
-      "toppick_score": 47,
+      "toppick_score": 50,
       "metrics": {
         "price": 132.05,
         "ma50": 129.58,
@@ -5194,17 +5194,17 @@
         "vol20ma": 1881670,
         "vol_ratio": 0.92,
         "growth_score": 3.5,
-        "earnings_score": 0.5,
+        "earnings_score": 1.0,
         "health_score": 2.0,
-        "eps_revision": "DOWN",
-        "peg": 2.27,
-        "steps_count": 3,
+        "eps_revision": "UP",
+        "peg": 2.43,
+        "steps_count": 4,
         "steps_list": [
           true,
           false,
           true,
           false,
-          false,
+          true,
           true
         ]
       },
@@ -5244,7 +5244,7 @@
         "earnings_score": 1.5,
         "health_score": 3.5,
         "eps_revision": "UP",
-        "peg": 0.8,
+        "peg": 0.82,
         "steps_count": 3,
         "steps_list": [
           false,
@@ -5317,7 +5317,7 @@
       "trailing_stop_line": 19.85,
       "horizontal_support": 16.98,
       "cooldown_until": null,
-      "toppick_score": 56,
+      "toppick_score": 59,
       "metrics": {
         "price": 12.1,
         "ma50": 13.86,
@@ -5328,7 +5328,7 @@
         "dist_to_stop_pct": -64.0,
         "vol20ma": 37118600,
         "vol_ratio": 0.44,
-        "growth_score": 4.5,
+        "growth_score": 5.0,
         "earnings_score": 1.5,
         "health_score": 2.7,
         "eps_revision": "UP_STRONG",
@@ -5493,7 +5493,7 @@
       "trailing_stop_line": 174.02,
       "horizontal_support": 169.64,
       "cooldown_until": null,
-      "toppick_score": 62,
+      "toppick_score": 65,
       "metrics": {
         "price": 133.9,
         "ma50": 168.16,
@@ -5505,17 +5505,17 @@
         "vol20ma": 1733860,
         "vol_ratio": 1.44,
         "growth_score": 4.0,
-        "earnings_score": 1.5,
+        "earnings_score": 2.0,
         "health_score": 4.5,
-        "eps_revision": "DOWN",
+        "eps_revision": "UP",
         "peg": 0.28,
-        "steps_count": 3,
+        "steps_count": 4,
         "steps_list": [
           true,
           false,
           true,
           true,
-          false,
+          true,
           false
         ]
       },
@@ -5816,7 +5816,7 @@
         "earnings_score": 1.5,
         "health_score": 3.2,
         "eps_revision": "UP_STRONG",
-        "peg": 3.78,
+        "peg": 3.6,
         "steps_count": 2,
         "steps_list": [
           false,
@@ -5908,7 +5908,7 @@
         "earnings_score": 1.5,
         "health_score": 4.5,
         "eps_revision": "UP",
-        "peg": 1.57,
+        "peg": 1.68,
         "steps_count": 4,
         "steps_list": [
           false,
@@ -7112,7 +7112,7 @@
         "earnings_score": 2.0,
         "health_score": 3.5,
         "eps_revision": "UP_STRONG",
-        "peg": 0.51,
+        "peg": 0.5,
         "steps_count": 4,
         "steps_list": [
           false,
@@ -7156,7 +7156,7 @@
         "earnings_score": 3.0,
         "health_score": 0.9,
         "eps_revision": "UP_STRONG",
-        "peg": 0.51,
+        "peg": 0.45,
         "steps_count": 4,
         "steps_list": [
           true,
@@ -7475,7 +7475,7 @@
         "earnings_score": 1.5,
         "health_score": 1.5,
         "eps_revision": "UP_STRONG",
-        "peg": 4.44,
+        "peg": 4.35,
         "steps_count": 5,
         "steps_list": [
           true,
@@ -7789,7 +7789,7 @@
         "earnings_score": 3.0,
         "health_score": 2.5,
         "eps_revision": "UP_STRONG",
-        "peg": 0.52,
+        "peg": 0.64,
         "steps_count": 4,
         "steps_list": [
           false,
@@ -8361,7 +8361,7 @@
         "earnings_score": 3.0,
         "health_score": 2.3,
         "eps_revision": "UP_STRONG",
-        "peg": 0.38,
+        "peg": 0.35,
         "steps_count": 5,
         "steps_list": [
           false,
@@ -8801,7 +8801,7 @@
         "earnings_score": 2.5,
         "health_score": 4.0,
         "eps_revision": "UP_STRONG",
-        "peg": 0.63,
+        "peg": 0.62,
         "steps_count": 4,
         "steps_list": [
           true,
@@ -9021,7 +9021,7 @@
         "earnings_score": 3.0,
         "health_score": 1.0,
         "eps_revision": "UP_STRONG",
-        "peg": 0.48,
+        "peg": 0.47,
         "steps_count": 4,
         "steps_list": [
           true,
@@ -9109,7 +9109,7 @@
         "earnings_score": 2.5,
         "health_score": 3.5,
         "eps_revision": "UP_STRONG",
-        "peg": 0.79,
+        "peg": 0.77,
         "steps_count": 6,
         "steps_list": [
           true,
@@ -9241,7 +9241,7 @@
         "earnings_score": 2.5,
         "health_score": 3.3,
         "eps_revision": "UP_STRONG",
-        "peg": 0.42,
+        "peg": 0.44,
         "steps_count": 5,
         "steps_list": [
           false,
@@ -9461,7 +9461,7 @@
         "earnings_score": 3.0,
         "health_score": 1.3,
         "eps_revision": "UP_STRONG",
-        "peg": 1.73,
+        "peg": 1.71,
         "steps_count": 5,
         "steps_list": [
           true,
@@ -9549,7 +9549,7 @@
         "earnings_score": 2.5,
         "health_score": 1.5,
         "eps_revision": "UP_STRONG",
-        "peg": 0.74,
+        "peg": 0.76,
         "steps_count": 5,
         "steps_list": [
           true,
@@ -9593,7 +9593,7 @@
         "earnings_score": 3.0,
         "health_score": 1.5,
         "eps_revision": "UP_STRONG",
-        "peg": 0.05,
+        "peg": 0.04,
         "steps_count": 5,
         "steps_list": [
           true,
