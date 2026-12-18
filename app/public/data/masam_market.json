@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "rate_env": "NON_ZERO",
   "dff": 4.14,
   "dff_change_text": "인상",
@@ -15,14 +15,14 @@
   "treasury_30y_10y_spread": 0.4,
   "wresbal_trillion": 3.0,
   "dollar_index": 125.1602,
-  "inflation_expectation_5y5y": 2.11,
+  "inflation_expectation_5y5y": 2.15,
   "treast_trillion": 4.61,
   "term_premium_10y": 0.8474,
   "qe_state": "QT",
   "treasury_10y_as_of": "2026-12-16",
   "treasury_30y_as_of": "2026-12-16",
   "dollar_index_as_of": "2026-12-11",
-  "inflation_expectation_5y5y_as_of": "2026-12-16",
+  "inflation_expectation_5y5y_as_of": "2026-12-17",
   "term_premium_10y_as_of": "2026-12-11",
   "walcl_trillion_as_of": "2026-12-16",
   "treast_trillion_as_of": "2026-12-16",
@@ -37,8 +37,8 @@
   "treasury_30y_10y_spread_chg_dir": "UP",
   "dollar_index_chg_20d": 2.6169,
   "dollar_index_chg_dir": "UP",
-  "inflation_expectation_5y5y_chg_20d": -0.05,
-  "inflation_expectation_5y5y_chg_dir": "DOWN",
+  "inflation_expectation_5y5y_chg_20d": 0.0,
+  "inflation_expectation_5y5y_chg_dir": "FLAT",
   "term_premium_10y_chg_20d": -0.1182,
   "term_premium_10y_chg_dir": "DOWN",
   "walcl_trillion_chg_4w": 0.01,
@@ -476,7 +476,6 @@
       125.1602
     ],
     "inflation_expectation_5y5y": [
-      2.33,
       2.34,
       2.35,
       2.36,
@@ -532,7 +531,8 @@
       2.09,
       2.09,
       2.11,
-      2.11
+      2.11,
+      2.15
     ],
     "treast_trillion": [
       4.2,
