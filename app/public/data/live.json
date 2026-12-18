@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-18T00:22:08Z",
-  "update_time": "09:22 KST",
+  "as_of": "2026-12-18T13:01:44Z",
+  "update_time": "22:01 KST",
   "quote_dates": {
     "^IXIC": "2026-12-17",
     "^GSPC": "2026-12-17",
@@ -12,7 +12,7 @@
     "IAU": "2026-12-17",
     "GLD": "2026-12-17",
     "TIP": "2026-12-17",
-    "^VIX": "2026-12-17",
+    "^VIX": "2026-12-18",
     "USDKRW=X": "2026-12-18",
     "NVDA": "2026-12-17",
     "GOOGL": "2026-12-17",
@@ -130,7 +130,7 @@
       "change_pct": 0.58
     },
     "005930.KS": {
-      "change_pct": -0.73
+      "change_pct": -0.5
     },
     "AMD": {
       "change_pct": 11.6
@@ -142,7 +142,7 @@
       "change_pct": 1.12
     },
     "000660.KS": {
-      "change_pct": -1.23
+      "change_pct": 0.08
     },
     "XOM": {
       "change_pct": 2.2
@@ -158,10 +158,10 @@
     }
   },
   "live_market": {
-    "vix": 20.38,
-    "vix_chg": -14.26,
-    "usd_krw": 1335.4,
-    "usd_krw_chg": -1.32,
-    "fear_greed": 32
+    "vix": 20.71,
+    "vix_chg": 1.62,
+    "usd_krw": 1344.9,
+    "usd_krw_chg": -0.62,
+    "fear_greed": 35
   }
 }
