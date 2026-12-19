@@ -214,7 +214,7 @@
         "earnings_score": 5.0,
         "health_score": 4.3,
         "eps_revision": "UP_STRONG",
-        "peg": 0.93,
+        "peg": 0.95,
         "steps_count": 5,
         "steps_list": [
           true,
@@ -881,7 +881,7 @@
         "earnings_score": 5.0,
         "health_score": 3.0,
         "eps_revision": "UP_STRONG",
-        "peg": 0.4,
+        "peg": 0.39,
         "steps_count": 5,
         "steps_list": [
           true,
@@ -1271,7 +1271,7 @@
       "trailing_stop_line": 233.96,
       "horizontal_support": 250.85,
       "cooldown_until": null,
-      "toppick_score": 72,
+      "toppick_score": 75,
       "metrics": {
         "price": null,
         "ma50": 217.26,
@@ -1283,7 +1283,7 @@
         "vol20ma": 2812865,
         "vol_ratio": 1.71,
         "growth_score": 3.0,
-        "earnings_score": 4.0,
+        "earnings_score": 4.5,
         "health_score": 2.8,
         "eps_revision": "UP_STRONG",
         "peg": 0.95,
@@ -3334,7 +3334,7 @@
         "earnings_score": 2.3,
         "health_score": 1.5,
         "eps_revision": "UP",
-        "peg": 1.01,
+        "peg": 1.0,
         "steps_count": 2,
         "steps_list": [
           false,
@@ -3422,7 +3422,7 @@
         "earnings_score": 5.0,
         "health_score": 2.1,
         "eps_revision": "UP_STRONG",
-        "peg": 0.67,
+        "peg": 0.65,
         "steps_count": 3,
         "steps_list": [
           true,
@@ -3718,7 +3718,7 @@
       "trailing_stop_line": 24.79,
       "horizontal_support": 28.5,
       "cooldown_until": null,
-      "toppick_score": 52,
+      "toppick_score": 49,
       "metrics": {
         "price": null,
         "ma50": 24.65,
@@ -3730,9 +3730,9 @@
         "vol20ma": 2328010,
         "vol_ratio": 2.82,
         "growth_score": 3.0,
-        "earnings_score": 2.8,
+        "earnings_score": 2.3,
         "health_score": 1.7,
-        "eps_revision": "UP_STRONG",
+        "eps_revision": "UP",
         "peg": 0.31,
         "steps_count": 2,
         "steps_list": [
@@ -4226,7 +4226,7 @@
         "earnings_score": 3.0,
         "health_score": 1.7,
         "eps_revision": "NEUTRAL",
-        "peg": 0.83,
+        "peg": 0.85,
         "steps_count": 2,
         "steps_list": [
           true,
@@ -4493,7 +4493,7 @@
         "earnings_score": 3.3,
         "health_score": 1.7,
         "eps_revision": "UP_STRONG",
-        "peg": 0.34,
+        "peg": 0.35,
         "steps_count": 4,
         "steps_list": [
           false,
@@ -4610,7 +4610,7 @@
       "trailing_stop_line": 44.06,
       "horizontal_support": 29.49,
       "cooldown_until": null,
-      "toppick_score": 42,
+      "toppick_score": 45,
       "metrics": {
         "price": null,
         "ma50": 29.2,
@@ -4622,17 +4622,17 @@
         "vol20ma": 4737257,
         "vol_ratio": 1.34,
         "growth_score": 1.0,
-        "earnings_score": 2.0,
+        "earnings_score": 2.5,
         "health_score": 3.0,
-        "eps_revision": "DOWN",
+        "eps_revision": "UP",
         "peg": null,
-        "steps_count": 1,
+        "steps_count": 2,
         "steps_list": [
           false,
           false,
           false,
           true,
-          false,
+          true,
           false
         ]
       },
@@ -4915,7 +4915,7 @@
       "weight": 0.0,
       "deployed_tranches": [],
       "recent_high": 164.54,
-      "trailing_stop_line": 131.63,
+      "trailing_stop_line": 131.64,
       "horizontal_support": 113.8,
       "cooldown_until": null,
       "toppick_score": 65,
@@ -5138,7 +5138,7 @@
       "trailing_stop_line": 25.54,
       "horizontal_support": 15.67,
       "cooldown_until": null,
-      "toppick_score": 70,
+      "toppick_score": 64,
       "metrics": {
         "price": null,
         "ma50": 13.74,
@@ -5150,17 +5150,17 @@
         "vol20ma": 16427814,
         "vol_ratio": 1.57,
         "growth_score": 4.5,
-        "earnings_score": 3.3,
+        "earnings_score": 2.3,
         "health_score": 3.7,
-        "eps_revision": "UP_STRONG",
+        "eps_revision": "DOWN",
         "peg": 0.08,
-        "steps_count": 3,
+        "steps_count": 2,
         "steps_list": [
           true,
           false,
           false,
           true,
-          true,
+          false,
           false
         ]
       },
@@ -5182,7 +5182,7 @@
       "trailing_stop_line": 131.78,
       "horizontal_support": 113.04,
       "cooldown_until": null,
-      "toppick_score": 47,
+      "toppick_score": 50,
       "metrics": {
         "price": null,
         "ma50": 129.49,
@@ -5194,17 +5194,17 @@
         "vol20ma": 1666427,
         "vol_ratio": 1.05,
         "growth_score": 3.5,
-        "earnings_score": 0.5,
+        "earnings_score": 1.0,
         "health_score": 2.0,
-        "eps_revision": "DOWN",
-        "peg": 2.3,
-        "steps_count": 2,
+        "eps_revision": "UP",
+        "peg": 2.46,
+        "steps_count": 3,
         "steps_list": [
           true,
           false,
           true,
           false,
-          false,
+          true,
           false
         ]
       },
@@ -5244,7 +5244,7 @@
         "earnings_score": 2.3,
         "health_score": 3.5,
         "eps_revision": "UP",
-        "peg": 0.8,
+        "peg": 0.82,
         "steps_count": 2,
         "steps_list": [
           false,
@@ -5288,7 +5288,7 @@
         "earnings_score": 4.5,
         "health_score": 1.6,
         "eps_revision": "UP_STRONG",
-        "peg": 0.49,
+        "peg": 0.56,
         "steps_count": 3,
         "steps_list": [
           true,
@@ -5493,7 +5493,7 @@
       "trailing_stop_line": 174.02,
       "horizontal_support": 169.64,
       "cooldown_until": null,
-      "toppick_score": 67,
+      "toppick_score": 70,
       "metrics": {
         "price": null,
         "ma50": 166.37,
@@ -5505,17 +5505,17 @@
         "vol20ma": 1848704,
         "vol_ratio": 1.35,
         "growth_score": 4.0,
-        "earnings_score": 2.3,
+        "earnings_score": 2.8,
         "health_score": 4.5,
-        "eps_revision": "DOWN",
+        "eps_revision": "UP",
         "peg": 0.3,
-        "steps_count": 3,
+        "steps_count": 4,
         "steps_list": [
           true,
           false,
           true,
           true,
-          false,
+          true,
           false
         ]
       },
@@ -5908,7 +5908,7 @@
         "earnings_score": 3.5,
         "health_score": 4.5,
         "eps_revision": "UP",
-        "peg": 1.59,
+        "peg": 1.71,
         "steps_count": 3,
         "steps_list": [
           false,
@@ -6936,7 +6936,7 @@
         "earnings_score": 3.0,
         "health_score": 2.5,
         "eps_revision": "UP_STRONG",
-        "peg": 1.78,
+        "peg": 1.79,
         "steps_count": 5,
         "steps_list": [
           true,
@@ -7156,7 +7156,7 @@
         "earnings_score": 5.0,
         "health_score": 0.9,
         "eps_revision": "UP_STRONG",
-        "peg": 0.57,
+        "peg": 0.5,
         "steps_count": 3,
         "steps_list": [
           true,
@@ -7244,7 +7244,7 @@
         "earnings_score": 5.0,
         "health_score": 2.0,
         "eps_revision": "UP_STRONG",
-        "peg": 0.11,
+        "peg": 0.1,
         "steps_count": 3,
         "steps_list": [
           false,
@@ -7471,7 +7471,7 @@
         "earnings_score": 3.5,
         "health_score": 1.5,
         "eps_revision": "UP_STRONG",
-        "peg": 4.69,
+        "peg": 4.59,
         "steps_count": 4,
         "steps_list": [
           true,
@@ -7785,7 +7785,7 @@
         "earnings_score": 5.0,
         "health_score": 2.5,
         "eps_revision": "UP_STRONG",
-        "peg": 0.56,
+        "peg": 0.68,
         "steps_count": 3,
         "steps_list": [
           false,
@@ -8357,7 +8357,7 @@
         "earnings_score": 3.8,
         "health_score": 2.3,
         "eps_revision": "UP_STRONG",
-        "peg": 0.43,
+        "peg": 0.39,
         "steps_count": 4,
         "steps_list": [
           false,
@@ -8797,7 +8797,7 @@
         "earnings_score": 3.3,
         "health_score": 4.0,
         "eps_revision": "UP_STRONG",
-        "peg": 0.64,
+        "peg": 0.63,
         "steps_count": 3,
         "steps_list": [
           true,
@@ -9105,7 +9105,7 @@
         "earnings_score": 3.3,
         "health_score": 3.5,
         "eps_revision": "UP_STRONG",
-        "peg": 0.84,
+        "peg": 0.82,
         "steps_count": 5,
         "steps_list": [
           true,
@@ -9545,7 +9545,7 @@
         "earnings_score": 4.5,
         "health_score": 1.5,
         "eps_revision": "UP_STRONG",
-        "peg": 0.75,
+        "peg": 0.77,
         "steps_count": 4,
         "steps_list": [
           true,
