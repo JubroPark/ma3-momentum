@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-22T01:58:36Z",
-  "update_time": "10:58 KST",
+  "as_of": "2026-12-22T02:37:09Z",
+  "update_time": "11:37 KST",
   "quote_dates": {
     "^IXIC": "2026-12-21",
     "^GSPC": "2026-12-21",
@@ -70,9 +70,9 @@
   },
   "qqq": {
     "price": 677.99,
-    "change_pct": 0.01,
+    "change_pct": 0.19,
     "ath": 759.66,
-    "intra_low": 626.34
+    "intra_low": 625.25
   },
   "hedges": {
     "TLT": 79.98,
@@ -103,7 +103,7 @@
       "change_pct": -4.24
     },
     "AVGO": {
-      "change_pct": 2.24
+      "change_pct": 2.42
     },
     "TSM": {
       "change_pct": 0.84
@@ -127,7 +127,7 @@
       "change_pct": -0.1
     },
     "005930.KS": {
-      "change_pct": -2.69
+      "change_pct": -2.75
     },
     "MU": {
       "change_pct": -0.79
@@ -142,7 +142,7 @@
       "change_pct": 1.05
     },
     "000660.KS": {
-      "change_pct": -3.37
+      "change_pct": -4.41
     },
     "XOM": {
       "change_pct": 1.03
@@ -160,8 +160,8 @@
   "live_market": {
     "vix": 17.0,
     "vix_chg": -2.24,
-    "usd_krw": 1339.5,
-    "usd_krw_chg": -0.22,
+    "usd_krw": 1337.8,
+    "usd_krw_chg": -0.34,
     "fear_greed": 40
   }
 }
