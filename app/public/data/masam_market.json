@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "rate_env": "NON_ZERO",
   "dff": 4.14,
   "dff_change_text": "인상",
@@ -15,14 +15,14 @@
   "treasury_30y_10y_spread": 0.39,
   "wresbal_trillion": 3.0,
   "dollar_index": 125.8799,
-  "inflation_expectation_5y5y": 2.17,
+  "inflation_expectation_5y5y": 2.16,
   "treast_trillion": 4.61,
   "term_premium_10y": 0.8779,
   "qe_state": "QT",
   "treasury_10y_as_of": "2026-12-21",
   "treasury_30y_as_of": "2026-12-21",
   "dollar_index_as_of": "2026-12-18",
-  "inflation_expectation_5y5y_as_of": "2026-12-21",
+  "inflation_expectation_5y5y_as_of": "2026-12-22",
   "term_premium_10y_as_of": "2026-12-18",
   "walcl_trillion_as_of": "2026-12-16",
   "treast_trillion_as_of": "2026-12-16",
@@ -478,7 +478,6 @@
     "inflation_expectation_5y5y": [
       2.36,
       2.36,
-      2.36,
       2.35,
       2.36,
       2.35,
@@ -532,7 +531,8 @@
       2.11,
       2.15,
       2.15,
-      2.17
+      2.17,
+      2.16
     ],
     "treast_trillion": [
       4.2,
