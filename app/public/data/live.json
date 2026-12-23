@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-22T23:42:14Z",
-  "update_time": "08:42 KST",
+  "as_of": "2026-12-23T00:11:59Z",
+  "update_time": "09:11 KST",
   "quote_dates": {
     "^IXIC": "2026-12-22",
     "^GSPC": "2026-12-22",
@@ -13,7 +13,7 @@
     "GLD": "2026-12-22",
     "TIP": "2026-12-22",
     "^VIX": "2026-12-22",
-    "USDKRW=X": "2026-12-22",
+    "USDKRW=X": "2026-12-23",
     "NVDA": "2026-12-22",
     "GOOGL": "2026-12-22",
     "AMZN": "2026-12-22",
@@ -48,11 +48,11 @@
   },
   "sp500": {
     "price": 7318.07,
-    "change_pct": -0.42
+    "change_pct": null
   },
   "dow": {
     "price": 49781.23,
-    "change_pct": -0.04
+    "change_pct": null
   },
   "rank1": {
     "ticker": "AAPL",
@@ -160,8 +160,8 @@
   "live_market": {
     "vix": 17.35,
     "vix_chg": 2.06,
-    "usd_krw": 1336.8,
-    "usd_krw_chg": -0.42,
+    "usd_krw": 1338.6,
+    "usd_krw_chg": 0.53,
     "fear_greed": 44
   }
 }
