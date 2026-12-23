@@ -7,8 +7,8 @@
   "walcl_trend": "DOWN",
   "walcl_trillion": 6.75,
   "treasury_10y": 5.02,
-  "treasury_10y_prev": 4.98,
-  "treasury_10y_change": 0.04,
+  "treasury_10y_prev": 5.02,
+  "treasury_10y_change": 0.0,
   "treasury_10y_trend": "UNKNOWN",
   "dff_trend": "UP",
   "treasury_30y": 5.41,
@@ -19,8 +19,8 @@
   "treast_trillion": 4.61,
   "term_premium_10y": 0.8779,
   "qe_state": "QT",
-  "treasury_10y_as_of": "2026-12-21",
-  "treasury_30y_as_of": "2026-12-21",
+  "treasury_10y_as_of": "2026-12-22",
+  "treasury_30y_as_of": "2026-12-22",
   "dollar_index_as_of": "2026-12-18",
   "inflation_expectation_5y5y_as_of": "2026-12-22",
   "term_premium_10y_as_of": "2026-12-18",
@@ -31,10 +31,10 @@
   "dff_chg_dir": "UP",
   "treasury_10y_chg_20d": 0.1,
   "treasury_10y_chg_dir": "UP",
-  "treasury_30y_chg_20d": 0.1,
+  "treasury_30y_chg_20d": 0.12,
   "treasury_30y_chg_dir": "UP",
-  "treasury_30y_10y_spread_chg_20d": 0.0,
-  "treasury_30y_10y_spread_chg_dir": "FLAT",
+  "treasury_30y_10y_spread_chg_20d": 0.02,
+  "treasury_30y_10y_spread_chg_dir": "UP",
   "dollar_index_chg_20d": 2.3546,
   "dollar_index_chg_dir": "UP",
   "inflation_expectation_5y5y_chg_20d": 0.05,
@@ -47,11 +47,11 @@
   "wresbal_trillion_chg_dir": "UP",
   "treast_trillion_chg_4w": 0.02,
   "treast_trillion_chg_dir": "UP",
-  "vix": 17.35,
+  "vix": 15.68,
   "fear_greed": 62,
   "usd_krw": 1315.5,
-  "market_sentiment": "위험회피",
-  "spy_ma200_label": "MA200 (-2.6%)",
+  "market_sentiment": "중립",
+  "spy_ma200_label": "MA200 (-1.4%)",
   "history": {
     "dff": [
       3.88,
@@ -91,7 +91,6 @@
       3.88,
       3.88,
       3.88,
-      3.88,
       3.89,
       3.89,
       3.89,
@@ -102,6 +101,7 @@
       3.89,
       3.89,
       3.89,
+      4.14,
       4.14,
       4.14,
       4.14,
@@ -178,7 +178,6 @@
       6.75
     ],
     "treasury_10y": [
-      5.26,
       5.29,
       5.24,
       5.28,
@@ -234,10 +233,10 @@
       4.9,
       4.99,
       4.98,
+      5.02,
       5.02
     ],
     "treasury_30y": [
-      5.59,
       5.64,
       5.61,
       5.63,
@@ -293,10 +292,10 @@
       5.3,
       5.38,
       5.37,
+      5.41,
       5.41
     ],
     "treasury_30y_10y_spread": [
-      0.33,
       0.35,
       0.37,
       0.35,
@@ -350,6 +349,7 @@
       0.38,
       0.4,
       0.4,
+      0.39,
       0.39,
       0.39,
       0.39
@@ -658,7 +658,6 @@
       0.8779
     ],
     "vix": [
-      17.49,
       18.7,
       19.3,
       22.91,
@@ -687,9 +686,9 @@
       20.38,
       17.39,
       17.0,
-      17.35
+      15.68
     ]
   },
-  "vix_chg_20d": -9.01,
+  "vix_chg_20d": -10.68,
   "vix_chg_dir": "DOWN"
 }
