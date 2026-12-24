@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-24T18:01:44Z",
-  "update_time": "03:01 KST",
+  "as_of": "2026-12-24T18:16:06Z",
+  "update_time": "03:16 KST",
   "quote_dates": {
     "^IXIC": "2026-12-24",
     "^GSPC": "2026-12-24",
@@ -42,16 +42,16 @@
   "nasdaq": {
     "price": 25187.15,
     "change_pct": 0.63,
-    "dist_to_masam_pct": 3.17,
+    "dist_to_masam_pct": 3.09,
     "from_ath_pct": -8.7,
     "last_masam_date": "2026-12-10"
   },
   "sp500": {
-    "price": 7430.96,
+    "price": 7430.93,
     "change_pct": 0.71
   },
   "dow": {
-    "price": 50539.48,
+    "price": 50539.15,
     "change_pct": 0.86
   },
   "rank1": {
@@ -76,9 +76,9 @@
   },
   "hedges": {
     "TLT": 79.67,
-    "IAU": 68.17,
-    "GLD": 332.45,
-    "TIP": 104.11
+    "IAU": 68.21,
+    "GLD": 332.6,
+    "TIP": 104.12
   },
   "mcap_live": {
     "AAPL": {
@@ -109,7 +109,7 @@
       "change_pct": 0.91
     },
     "TSM": {
-      "change_pct": -0.47
+      "change_pct": -0.29
     },
     "2222.SR": {
       "change_pct": -0.08
@@ -118,10 +118,10 @@
       "change_pct": -0.13
     },
     "BRK-B": {
-      "change_pct": 0.53
+      "change_pct": 0.35
     },
     "LLY": {
-      "change_pct": 1.6
+      "change_pct": 1.34
     },
     "WMT": {
       "change_pct": 1.1
@@ -133,7 +133,7 @@
       "change_pct": -1.41
     },
     "V": {
-      "change_pct": 1.52
+      "change_pct": 1.35
     },
     "JPM": {
       "change_pct": 0.88
@@ -142,26 +142,26 @@
       "change_pct": -1.34
     },
     "XOM": {
-      "change_pct": 0.63
+      "change_pct": 0.62
     },
     "000660.KS": {
       "change_pct": 0.08
     },
     "JNJ": {
-      "change_pct": 0.6
+      "change_pct": 0.56
     },
     "MA": {
-      "change_pct": 1.77
+      "change_pct": 1.51
     },
     "ASML": {
       "change_pct": -1.5
     }
   },
   "live_market": {
-    "vix": 15.01,
-    "vix_chg": -4.27,
-    "usd_krw": 1333.1,
-    "usd_krw_chg": -0.24,
+    "vix": 14.77,
+    "vix_chg": -5.8,
+    "usd_krw": 1333.5,
+    "usd_krw_chg": -0.21,
     "fear_greed": 54
   }
 }
