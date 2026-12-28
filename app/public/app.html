@@ -26,9 +26,10 @@
   body{background:var(--bg);color:var(--txt);overflow:hidden;}
 
   .app{
-    width:100%;height:100%;max-width:390px;margin:0 auto;
+    /* 480px 이하는 요소 자체 여백(17px)만, 넓어질수록 좌우 여백 증가. 콘텐츠 폭은 최대 960px */
+    --gutter:max(env(safe-area-inset-left,0px),env(safe-area-inset-right,0px),(100vw - 480px)*.1,(100vw - 960px)/2);
+    width:100%;height:100%;
     background:var(--bg);position:relative;display:flex;flex-direction:column;
-    box-shadow:0 0 34px rgba(0,0,0,.4);
   }
   /* 상태바: 실제 기기 노치 영역 회피용 safe-area */
   .safe-top{flex:0 0 auto;height:env(safe-area-inset-top,0px);}
@@ -36,10 +37,11 @@
   .view{display:none;flex:1;min-height:0;flex-direction:column;}
   .view.active{display:flex;animation:fade .26s ease;}
   @keyframes fade{from{opacity:0;transform:translateY(5.1px)}to{opacity:1;transform:none}}
-  .body{flex:1;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;}
+  .body{flex:1;padding-inline:var(--gutter);overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;}
   .body::-webkit-scrollbar{display:none;}
 
-  .topbar{display:flex;align-items:center;justify-content:flex-end;gap:17px;padding:11.9px 17px 3.4px;}
+  .topbar{display:flex;align-items:center;justify-content:flex-end;gap:17px;padding:11.9px 17px 3.4px;white-space:nowrap;}
+  @media (max-width:359px){.topbar{gap:8px;}}
   .topbar .left{margin-right:auto;}
   .topbar svg,.topbar .iconify{width:20px;height:20px;cursor:pointer;}
   .topbar .menu{position:relative;}
@@ -237,6 +239,7 @@
 
   .tabbar{flex:0 0 auto;display:flex;align-items:center;padding:8.5px 15.3px;background:var(--bg);
     border-top:1px solid rgba(255,255,255,.04);position:relative;z-index:30;
+    padding-inline:calc(15.3px + var(--gutter));
     padding-bottom:calc(16px + env(safe-area-inset-bottom,12px));}
   .tabbar .back{position:absolute;left:15.3px;top:5.1px;width:42.5px;height:42.5px;border-radius:50%;
     background:rgba(255,255,255,.07);display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background .12s;}
@@ -260,6 +263,8 @@
   @keyframes trophy-shine{0%,100%{filter:brightness(1)}50%{filter:brightness(1.15) drop-shadow(0 0 3px #F7C94866)}}
   @keyframes trophy-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
   @keyframes hedge-slide{0%{transform:translateX(0)}100%{transform:translateX(var(--hedge-slide-dist,0px))}}
+  /* 넓은 화면에선 문구가 한 줄에 다 들어가므로 흐름 애니메이션·복제 문구 제거 */
+  @media (min-width:600px){#hedge-scroll-inner{animation:none!important;}.hedge-dup{display:none!important;}}
   .rt-ping{position:relative;display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;}
   .rt-ping::before{content:'';position:absolute;width:8px;height:8px;border-radius:50%;background:var(--blue);opacity:.4;animation:rt-ping 1.4s ease-out infinite;}
   .rt-ping .dot{width:8px;height:8px;border-radius:50%;background:var(--blue);position:relative;z-index:1;}
@@ -3089,7 +3094,7 @@ if ('serviceWorker' in navigator) {
 
 <!-- ===== 6단계 세부 드로어 ===== -->
 <div id="steps-overlay" onclick="closeStepsDrawer()" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:200;transition:opacity .28s ease;opacity:0;backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);"></div>
-<div id="steps-drawer" style="display:none;position:fixed;bottom:0;left:50%;transform:translateX(-50%) translateY(100%);width:100%;max-width:430px;background:#1D1D25;border-radius:24px 24px 0 0;z-index:201;padding:0 0 env(safe-area-inset-bottom,24px);transition:transform .32s cubic-bezier(.32,1.2,.48,1);max-height:92dvh;overflow:hidden;box-shadow:0 -8px 48px rgba(0,0,0,.55);">
+<div id="steps-drawer" style="display:none;position:fixed;bottom:0;left:50%;transform:translateX(-50%) translateY(100%);width:100%;max-width:640px;background:#1D1D25;border-radius:24px 24px 0 0;z-index:201;padding:0 0 env(safe-area-inset-bottom,24px);transition:transform .32s cubic-bezier(.32,1.2,.48,1);max-height:92dvh;overflow:hidden;box-shadow:0 -8px 48px rgba(0,0,0,.55);">
   <div style="padding:14px 20px 0;display:flex;align-items:center;justify-content:center;position:relative;">
     <div style="width:40px;height:4px;border-radius:2px;background:#36363F;"></div>
   </div>
@@ -3098,7 +3103,7 @@ if ('serviceWorker' in navigator) {
 
 <!-- ===== 권장 비중 자세히 보기 드로어 ===== -->
 <div id="alloc-overlay" onclick="closeAllocDetail()" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:200;transition:opacity .28s ease;opacity:0;backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);"></div>
-<div id="alloc-drawer" style="display:none;position:fixed;bottom:0;left:50%;transform:translateX(-50%) translateY(100%);width:100%;max-width:430px;background:#1D1D25;border-radius:24px 24px 0 0;z-index:201;padding:0 0 env(safe-area-inset-bottom,24px);transition:transform .32s cubic-bezier(.32,1.2,.48,1);max-height:80dvh;overflow:hidden;box-shadow:0 -8px 48px rgba(0,0,0,.55);">
+<div id="alloc-drawer" style="display:none;position:fixed;bottom:0;left:50%;transform:translateX(-50%) translateY(100%);width:100%;max-width:640px;background:#1D1D25;border-radius:24px 24px 0 0;z-index:201;padding:0 0 env(safe-area-inset-bottom,24px);transition:transform .32s cubic-bezier(.32,1.2,.48,1);max-height:80dvh;overflow:hidden;box-shadow:0 -8px 48px rgba(0,0,0,.55);">
   <div style="padding:14px 20px 0;display:flex;align-items:center;justify-content:center;">
     <div style="width:40px;height:4px;border-radius:2px;background:#36363F;"></div>
   </div>
@@ -3107,7 +3112,7 @@ if ('serviceWorker' in navigator) {
 
 <!-- ===== 알림 히스토리 드로어 ===== -->
 <div id="notif-overlay" onclick="closeNotifDrawer()" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:200;transition:opacity .28s ease;opacity:0;backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);"></div>
-<div id="notif-drawer" style="display:none;position:fixed;bottom:0;left:50%;transform:translateX(-50%) translateY(100%);width:100%;max-width:430px;background:#1D1D25;border-radius:24px 24px 0 0;z-index:201;padding:0 0 env(safe-area-inset-bottom,24px);transition:transform .32s cubic-bezier(.32,1.2,.48,1);max-height:80dvh;overflow:hidden;box-shadow:0 -8px 48px rgba(0,0,0,.55);">
+<div id="notif-drawer" style="display:none;position:fixed;bottom:0;left:50%;transform:translateX(-50%) translateY(100%);width:100%;max-width:640px;background:#1D1D25;border-radius:24px 24px 0 0;z-index:201;padding:0 0 env(safe-area-inset-bottom,24px);transition:transform .32s cubic-bezier(.32,1.2,.48,1);max-height:80dvh;overflow:hidden;box-shadow:0 -8px 48px rgba(0,0,0,.55);">
   <div style="padding:14px 20px 0;display:flex;align-items:center;justify-content:center;">
     <div style="width:40px;height:4px;border-radius:2px;background:#36363F;"></div>
   </div>

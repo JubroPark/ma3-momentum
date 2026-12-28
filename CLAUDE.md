@@ -451,7 +451,7 @@ GREEN 정상 / YELLOW 1차 보수적·경고 / RED 신규 매수 차단(기존 3
 --blue:#3182F6; --teal:#2BC4B6; --green:#2BC4B6; --purple:#8B5CF6; --amber:#F7A93B;
 /* 그라데이션 액센트(AI/모멘텀 강조): linear-gradient(110deg,#6d5efc,#3182F6 55%,#8b5cf6) */
 ```
-- 모바일 폭 390px, 다크. 폰트 Pretendard Variable(500/600/700/800). 카드 radius ~16px, 좌우 패딩 17px. 아이콘 Iconify(bxs/heroicons) + twemoji(국기·이모지).
+- 화면 전체 폭 사용(폴더블 내부/외부 포함, 고정 폭 금지), 다크. 480px 초과분은 `.app`의 `--gutter`로 좌우 여백 확대, 콘텐츠 최대 960px, 드로어 최대 640px. 디자인 기준 폭은 390px. 폰트 Pretendard Variable(500/600/700/800). 카드 radius ~16px, 좌우 패딩 17px. 아이콘 Iconify(bxs/heroicons) + twemoji(국기·이모지).
 
 ### 9-2. 앱 셸 · IA
 
