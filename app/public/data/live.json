@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-29T22:00:02Z",
-  "update_time": "07:00 KST",
+  "as_of": "2026-12-29T22:34:36Z",
+  "update_time": "07:34 KST",
   "quote_dates": {
     "^IXIC": "2026-12-29",
     "^GSPC": "2026-12-29",
@@ -38,7 +38,7 @@
     "ASML": "2026-12-29",
     "ANT": "2026-12-29",
     "ABBV": "2026-12-16",
-    "CSCO": "2026-12-28"
+    "CSCO": "2026-12-29"
   },
   "nasdaq": {
     "price": 24936.33,
@@ -130,14 +130,14 @@
     "005930.KS": {
       "change_pct": 1.34
     },
-    "MU": {
-      "change_pct": -4.54
-    },
     "V": {
       "change_pct": -0.04
     },
     "JPM": {
       "change_pct": -0.07
+    },
+    "MU": {
+      "change_pct": -4.54
     },
     "AMD": {
       "change_pct": -1.48
@@ -154,15 +154,15 @@
     "MA": {
       "change_pct": 0.17
     },
-    "ASML": {
-      "change_pct": -1.91
+    "CSCO": {
+      "change_pct": 2.08
     }
   },
   "live_market": {
     "vix": 15.55,
     "vix_chg": 0.78,
-    "usd_krw": 1331.5,
-    "usd_krw_chg": -0.13,
+    "usd_krw": 1331.2,
+    "usd_krw_chg": -0.15,
     "fear_greed": 49
   }
 }
