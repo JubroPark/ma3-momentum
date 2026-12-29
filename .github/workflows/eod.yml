@@ -36,6 +36,12 @@ jobs:
       - name: 모멘텀 종목 지표 수집
         run: python scripts/fetch_momentum.py
 
+      # 실패해도 나머지 EOD 데이터는 커밋하고, 맨 끝에서 실패 처리(메일 수신용)
+      - name: 모니터링용 일봉(prices.json) 저장
+        id: prices
+        continue-on-error: true
+        run: python scripts/fetch_prices.py
+
       - name: JSON 커밋 & 푸시
         run: |
           git config user.name "github-actions[bot]"
@@ -65,4 +71,10 @@ jobs:
         if: steps.eod.outputs.mcap_stale == 'true'
         run: |
           echo "::error::companiesmarketcap.com 스크래핑 실패 — 직전 순위 재사용. scrape_top_companies() 정규식 확인 필요"
+          exit 1
+
+      - name: prices.json 갱신 실패 알림
+        if: ${{ !cancelled() && steps.prices.outcome == 'failure' }}
+        run: |
+          echo "::error::prices.json 갱신 실패 — 직전 파일 유지됨. 외부 전략 비교 모니터링이 최신 가격을 못 읽음"
           exit 1

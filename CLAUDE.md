@@ -342,6 +342,7 @@ GREEN 정상 / YELLOW 1차 보수적·경고 / RED 신규 매수 차단(기존 3
 | `hedge_prices.json` | TLT·IAU·GLD·TIP 일봉 | A |
 | `masam_market.json` | 금리환경·QE·10Y 추세·연준총자산(T)·DFF등락·나스닥시장심리·(표시)VIX·F&G·환율 | A |
 | `positions.json` | 모멘텀 포지션(상태·평단·비중·트랜치·스탑·수평지지·쿨다운) | B |
+| `prices.json` | 외부 전략 비교 모니터링 전달용 일봉(시가·종가·배당·분할, 배당 미조정). 최근 5거래일만 매일 덮어씀, `positions.json` 전 종목+QQQ·SPY. 거래일 판정은 `as_of`(실제 마지막 거래일) 기준, 못 구한 종목은 `missing`. `fetch_prices.py` 생성 — 모니터링이 Yahoo를 직접 호출하면 429(2026-12-26~) | B |
 | `indicators.json` | 종목별 MA50/200·ATR·atrPct·recentHigh·수평지지 | B |
 | `actions.json` | 엔진 출력 액션(HOLD/BUY_1~3/TRIM_HALF/EXIT) | B |
 | `transitions.json` | append-only 상태 전이 기록 | B |
