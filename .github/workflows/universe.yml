@@ -6,6 +6,11 @@ on:
     - cron: "0 23 * * 1-5"
   workflow_dispatch: # 수동 실행 가능
 
+# positions.json을 함께 쓰는 EOD·유니버스 배치가 겹치면 푸시 충돌로 저장이 누락되므로 차례로 실행
+concurrency:
+  group: data-batch
+  cancel-in-progress: false
+
 jobs:
   universe:
     runs-on: ubuntu-latest
@@ -14,6 +19,8 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main # 대기 후 시작해도 트리거 시점이 아닌 최신 데이터 기준으로 실행
 
       - uses: actions/setup-python@v5
         with:
@@ -38,10 +45,13 @@ jobs:
           git restore --staged app/public/data/push_subscriptions.json 2>/dev/null || true
           git diff --staged --quiet || git commit -m "data: 유니버스 스크리닝 + positions sync $(date -u '+%Y-%m-%d')"
           for i in 1 2 3 4 5; do
-            git pull --rebase --autostash origin main && git push && break
+            git pull --rebase --autostash origin main && git push && exit 0
+            git rebase --abort 2>/dev/null || true
             echo "푸시 충돌, 재시도 ($i/5)..."
             sleep $((5 * i))
           done
+          echo "::error::5회 재시도 후에도 푸시 실패 — 이번 데이터가 저장되지 않음"
+          exit 1
 
       - name: EOD 재실행 트리거 (universe 완료 후 full sync)
         run: |

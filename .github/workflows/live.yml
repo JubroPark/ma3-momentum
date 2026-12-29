@@ -16,6 +16,11 @@ on:
     - cron: "0,15 21 * * 1-5"
   workflow_dispatch:
 
+# live.json을 동시에 쓰지 않도록 차례로 실행
+concurrency:
+  group: live-batch
+  cancel-in-progress: false
+
 jobs:
   live:
     runs-on: ubuntu-latest
@@ -24,6 +29,8 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main # 대기 후 시작해도 트리거 시점이 아닌 최신 데이터 기준으로 실행
 
       - uses: actions/setup-python@v5
         with:
@@ -47,8 +54,11 @@ jobs:
           else
             git commit -m "data: live $(date -u '+%H:%M UTC')"
             for i in 1 2 3 4 5; do
-              git pull --rebase origin main && git push && break
+              git pull --rebase origin main && git push && exit 0
+              git rebase --abort 2>/dev/null || true
               echo "푸시 충돌, 재시도 ($i/5)..."
               sleep $((5 * i))
             done
+            echo "::error::5회 재시도 후에도 푸시 실패 — 이번 데이터가 저장되지 않음"
+            exit 1
           fi
