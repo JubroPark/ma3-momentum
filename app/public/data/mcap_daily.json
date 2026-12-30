@@ -8,29 +8,29 @@
       "ticker_display": "AAPL",
       "slug": "AAPL",
       "name": "Apple",
-      "mcap_usd": 4990351441920,
+      "mcap_usd": 4940651560960,
       "is_leader": true,
       "gap_pct_from_rank1": 0.0
     },
     {
       "rank": 2,
-      "ticker": "GOOGL",
-      "ticker_display": "GOOG",
-      "slug": "GOOG",
-      "name": "Alphabet (Google)",
-      "mcap_usd": 3463834501120,
-      "is_leader": false,
-      "gap_pct_from_rank1": 30.6
-    },
-    {
-      "rank": 3,
       "ticker": "MSFT",
       "ticker_display": "MSFT",
       "slug": "MSFT",
       "name": "Microsoft",
-      "mcap_usd": 3429713575936,
+      "mcap_usd": 3432164360192,
       "is_leader": false,
-      "gap_pct_from_rank1": 31.3
+      "gap_pct_from_rank1": 30.5
+    },
+    {
+      "rank": 3,
+      "ticker": "GOOGL",
+      "ticker_display": "GOOG",
+      "slug": "GOOG",
+      "name": "Alphabet (Google)",
+      "mcap_usd": 3422526636032,
+      "is_leader": false,
+      "gap_pct_from_rank1": 30.7
     },
     {
       "rank": 4,
@@ -38,9 +38,9 @@
       "ticker_display": "NVDA",
       "slug": "NVDA",
       "name": "NVIDIA",
-      "mcap_usd": 3362640101376,
+      "mcap_usd": 3280079945728,
       "is_leader": false,
-      "gap_pct_from_rank1": 32.6
+      "gap_pct_from_rank1": 33.6
     },
     {
       "rank": 5,
@@ -48,9 +48,9 @@
       "ticker_display": "AMZN",
       "slug": "AMZN",
       "name": "Amazon",
-      "mcap_usd": 2962691457024,
+      "mcap_usd": 2939443478528,
       "is_leader": false,
-      "gap_pct_from_rank1": 40.6
+      "gap_pct_from_rank1": 40.5
     },
     {
       "rank": 6,
@@ -58,9 +58,9 @@
       "ticker_display": "SPCX",
       "slug": "SPCX",
       "name": "SpaceX",
-      "mcap_usd": 2098274369536,
+      "mcap_usd": 2050740715520,
       "is_leader": false,
-      "gap_pct_from_rank1": 58.0
+      "gap_pct_from_rank1": 58.5
     },
     {
       "rank": 7,
@@ -68,9 +68,9 @@
       "ticker_display": "ANT",
       "slug": "ANT",
       "name": "Anthropic",
-      "mcap_usd": 2009540984832,
+      "mcap_usd": 2050041970688,
       "is_leader": false,
-      "gap_pct_from_rank1": 59.7
+      "gap_pct_from_rank1": 58.5
     },
     {
       "rank": 8,
@@ -78,9 +78,9 @@
       "ticker_display": "AVGO",
       "slug": "AVGO",
       "name": "Broadcom",
-      "mcap_usd": 1903926968320,
+      "mcap_usd": 1883403714560,
       "is_leader": false,
-      "gap_pct_from_rank1": 61.8
+      "gap_pct_from_rank1": 61.9
     },
     {
       "rank": 9,
@@ -88,9 +88,9 @@
       "ticker_display": "META",
       "slug": "META",
       "name": "Meta Platforms (Facebook)",
-      "mcap_usd": 1845785001984,
+      "mcap_usd": 1802635706368,
       "is_leader": false,
-      "gap_pct_from_rank1": 63.0
+      "gap_pct_from_rank1": 63.5
     },
     {
       "rank": 10,
@@ -98,9 +98,9 @@
       "ticker_display": "TSM",
       "slug": "TSM",
       "name": "TSMC",
-      "mcap_usd": 1776833789952,
+      "mcap_usd": 1770558193664,
       "is_leader": false,
-      "gap_pct_from_rank1": 64.4
+      "gap_pct_from_rank1": 64.2
     },
     {
       "rank": 11,
@@ -108,9 +108,9 @@
       "ticker_display": "2222.SR",
       "slug": "2222.SR",
       "name": "Saudi Aramco",
-      "mcap_usd": 1691804391871,
+      "mcap_usd": 1693706279896,
       "is_leader": false,
-      "gap_pct_from_rank1": 66.1
+      "gap_pct_from_rank1": 65.7
     },
     {
       "rank": 12,
@@ -118,9 +118,9 @@
       "ticker_display": "TSLA",
       "slug": "TSLA",
       "name": "Tesla",
-      "mcap_usd": 1518807678976,
+      "mcap_usd": 1531851833344,
       "is_leader": false,
-      "gap_pct_from_rank1": 69.6
+      "gap_pct_from_rank1": 69.0
     },
     {
       "rank": 13,
@@ -128,9 +128,9 @@
       "ticker_display": "BRK-B",
       "slug": "BRK-B",
       "name": "Berkshire Hathaway",
-      "mcap_usd": 1255335919616,
+      "mcap_usd": 1256355659776,
       "is_leader": false,
-      "gap_pct_from_rank1": 74.8
+      "gap_pct_from_rank1": 74.6
     },
     {
       "rank": 14,
@@ -138,7 +138,7 @@
       "ticker_display": "LLY",
       "slug": "LLY",
       "name": "Eli Lilly",
-      "mcap_usd": 1202853249024,
+      "mcap_usd": 1192930312192,
       "is_leader": false,
       "gap_pct_from_rank1": 75.9
     },
@@ -148,7 +148,7 @@
       "ticker_display": "WMT",
       "slug": "WMT",
       "name": "Walmart",
-      "mcap_usd": 986720567296,
+      "mcap_usd": 976347398144,
       "is_leader": false,
       "gap_pct_from_rank1": 80.2
     },
@@ -158,9 +158,9 @@
       "ticker_display": "005930.KS",
       "slug": "005930.KS",
       "name": "Samsung",
-      "mcap_usd": 856095253979,
+      "mcap_usd": 858763907154,
       "is_leader": false,
-      "gap_pct_from_rank1": 82.8
+      "gap_pct_from_rank1": 82.6
     },
     {
       "rank": 17,
@@ -168,7 +168,7 @@
       "ticker_display": "V",
       "slug": "V",
       "name": "Visa",
-      "mcap_usd": 833136689152,
+      "mcap_usd": 826089537536,
       "is_leader": false,
       "gap_pct_from_rank1": 83.3
     },
@@ -178,7 +178,7 @@
       "ticker_display": "JPM",
       "slug": "JPM",
       "name": "JPMorgan Chase",
-      "mcap_usd": 826399129600,
+      "mcap_usd": 818512003072,
       "is_leader": false,
       "gap_pct_from_rank1": 83.4
     },
@@ -188,9 +188,9 @@
       "ticker_display": "MU",
       "slug": "MU",
       "name": "Micron Technology",
-      "mcap_usd": 805422104576,
+      "mcap_usd": 789446000640,
       "is_leader": false,
-      "gap_pct_from_rank1": 83.9
+      "gap_pct_from_rank1": 84.0
     },
     {
       "rank": 20,
@@ -198,7 +198,7 @@
       "ticker_display": "AMD",
       "slug": "AMD",
       "name": "AMD",
-      "mcap_usd": 789383544832,
+      "mcap_usd": 782928773120,
       "is_leader": false,
       "gap_pct_from_rank1": 84.2
     },
@@ -208,9 +208,9 @@
       "ticker_display": "XOM",
       "slug": "XOM",
       "name": "Exxon Mobil",
-      "mcap_usd": 664260575232,
+      "mcap_usd": 660058996736,
       "is_leader": false,
-      "gap_pct_from_rank1": 86.7
+      "gap_pct_from_rank1": 86.6
     },
     {
       "rank": 22,
@@ -218,29 +218,29 @@
       "ticker_display": "JNJ",
       "slug": "JNJ",
       "name": "Johnson & Johnson",
-      "mcap_usd": 625419223040,
+      "mcap_usd": 620917555200,
       "is_leader": false,
-      "gap_pct_from_rank1": 87.5
+      "gap_pct_from_rank1": 87.4
     },
     {
       "rank": 23,
-      "ticker": "MA",
-      "ticker_display": "MA",
-      "slug": "MA",
-      "name": "Mastercard",
-      "mcap_usd": 595170099200,
-      "is_leader": false,
-      "gap_pct_from_rank1": 88.1
-    },
-    {
-      "rank": 24,
       "ticker": "000660.KS",
       "ticker_display": "000660.KS",
       "slug": "000660.KS",
       "name": "SK Hynix",
-      "mcap_usd": 588053365679,
+      "mcap_usd": 593563351361,
       "is_leader": false,
-      "gap_pct_from_rank1": 88.2
+      "gap_pct_from_rank1": 88.0
+    },
+    {
+      "rank": 24,
+      "ticker": "MA",
+      "ticker_display": "MA",
+      "slug": "MA",
+      "name": "Mastercard",
+      "mcap_usd": 589368066048,
+      "is_leader": false,
+      "gap_pct_from_rank1": 88.1
     },
     {
       "rank": 25,
@@ -248,9 +248,9 @@
       "ticker_display": "CSCO",
       "slug": "CSCO",
       "name": "Cisco",
-      "mcap_usd": 532033372160,
+      "mcap_usd": 541613555712,
       "is_leader": false,
-      "gap_pct_from_rank1": 89.3
+      "gap_pct_from_rank1": 89.0
     }
   ]
 }

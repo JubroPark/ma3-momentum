@@ -1,40 +1,5 @@
 [
   {
-    "date": "2026-11-16",
-    "type": "zone_reach",
-    "text": "QQQ 직전고점 대비 1구간(2.5%) 하락 도달"
-  },
-  {
-    "date": "2026-11-16",
-    "type": "rank2_swap",
-    "text": "2등주가 NVDA → MSFT로 바뀌었습니다"
-  },
-  {
-    "date": "2026-11-19",
-    "type": "zone_reach",
-    "text": "QQQ 직전고점 대비 2구간(5.0%) 하락 도달"
-  },
-  {
-    "date": "2026-11-20",
-    "type": "masam_mode",
-    "text": "NORMAL → CRISIS 전환"
-  },
-  {
-    "date": "2026-11-23",
-    "type": "rank2_swap",
-    "text": "2등주가 MSFT → NVDA로 바뀌었습니다"
-  },
-  {
-    "date": "2026-11-25",
-    "type": "rank2_swap",
-    "text": "2등주가 NVDA → MSFT로 바뀌었습니다"
-  },
-  {
-    "date": "2026-11-27",
-    "type": "masam_mode",
-    "text": "CRISIS → NORMAL 전환"
-  },
-  {
     "date": "2026-11-30",
     "type": "rank2_swap",
     "text": "2등주가 MSFT → NVDA로 바뀌었습니다"
@@ -73,5 +38,10 @@
     "date": "2026-12-14",
     "type": "rank2_swap",
     "text": "2등주가 MSFT → GOOGL로 바뀌었습니다"
+  },
+  {
+    "date": "2026-12-30",
+    "type": "rank2_swap",
+    "text": "2등주가 GOOGL → MSFT로 바뀌었습니다"
   }
 ]
