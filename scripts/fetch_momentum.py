@@ -34,6 +34,8 @@ from typing import Optional
 
 import yfinance as yf
 
+from fetch_eod import fill_nan_tail
+
 _NAVER_HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; universe-screener/1.0)"}
 
 
@@ -543,7 +545,7 @@ def process_symbol(item: dict, regime: str) -> tuple:
     print(f"  {symbol} 조회 중...")
     try:
         ticker = yf.Ticker(symbol)
-        hist = ticker.history(period="1y", auto_adjust=True)
+        hist = fill_nan_tail(ticker, ticker.history(period="1y", auto_adjust=True))
         if hist.empty:
             print(f"  [경고] {symbol} 데이터 없음 — 스킵")
             return item, None

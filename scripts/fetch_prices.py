@@ -15,8 +15,8 @@ from zoneinfo import ZoneInfo
 import yfinance as yf
 
 DATA = Path(__file__).parent.parent / "app/public/data"
-CALENDAR = "SPY"           # 거래일 기준 종목
-ETFS = ["QQQ", CALENDAR]
+CALENDAR = "^IXIC"         # 거래일 기준. 주식·ETF는 최신 거래일이 빠져 올 때가 있어(12-30·31) 지수로 판정
+ETFS = ["QQQ", "SPY"]
 SESSIONS = 5
 CLOSE_HOUR = 16            # 뉴욕 정규장 마감
 

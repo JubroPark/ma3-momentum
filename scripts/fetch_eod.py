@@ -61,12 +61,9 @@ def add_months(d: date, months: int) -> date:
 
 # ── 가격 데이터 ───────────────────────────────────────────────────────────────
 
-def fetch_history(ticker: str, period: str = "1y"):
-    t = yf.Ticker(ticker)
-    hist = t.history(period=period, auto_adjust=True)
-    if hist.empty:
-        sys.exit(f"[오류] {ticker} 가격 조회 실패")
-    if math.isnan(hist["Close"].iloc[-1]):
+def fill_nan_tail(t, hist):
+    """최신 종가가 NaN이면 빠진 구간만 재조회해 붙임. 끝내 못 구하면 빈 DataFrame."""
+    if not hist.empty and math.isnan(hist["Close"].iloc[-1]):
         # yfinance가 긴 기간(period= 또는 여러 행에 걸친 start~end)을 조회하면
         # 최신 종가를 NaN으로 잘못 반환하는 버그가 있음(Yahoo 서버엔 실제 값이
         # 있는데도 발생 — 2026-09-15 확인, NVDA/AAPL/MSFT/QQQ 재현·^IXIC는
@@ -76,13 +73,21 @@ def fetch_history(ticker: str, period: str = "1y"):
         # 구간 안에 직전 유효 행이 같이 딸려오면 똑같이 NaN 재현).
         hist = hist[hist["Close"].notna()]
         if hist.empty:
-            sys.exit(f"[오류] {ticker} 가격 조회 실패")
+            return hist
         gap_start = hist.index[-1].date() + timedelta(days=1)
         recent = t.history(start=gap_start, end=date.today() + timedelta(days=1), auto_adjust=True)
         recent = recent[recent["Close"].notna()]
         if recent.empty:
-            sys.exit(f"[오류] {ticker} 가격 조회 실패(재시도 후에도 NaN)")
+            return recent
         hist = pd.concat([hist, recent[~recent.index.isin(hist.index)]])
+    return hist
+
+
+def fetch_history(ticker: str, period: str = "1y"):
+    t = yf.Ticker(ticker)
+    hist = fill_nan_tail(t, t.history(period=period, auto_adjust=True))
+    if hist.empty:
+        sys.exit(f"[오류] {ticker} 가격 조회 실패(재조회 후에도 NaN 포함)")
     return hist
 
 
@@ -366,7 +371,8 @@ def fetch_hedge_prices() -> dict:
     prices = {}
     for ticker in HEDGE_TICKERS:
         try:
-            hist = yf.Ticker(ticker).history(period="5d", auto_adjust=True)
+            t = yf.Ticker(ticker)
+            hist = fill_nan_tail(t, t.history(period="5d", auto_adjust=True))
             price = float(hist["Close"].iloc[-1])
             prices[ticker] = round(price, 2) if not math.isnan(price) else None
         except Exception:

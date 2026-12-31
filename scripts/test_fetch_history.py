@@ -8,6 +8,7 @@ from unittest.mock import patch
 import pandas as pd
 
 import fetch_eod
+import fetch_momentum
 
 
 class _StubTicker:
@@ -54,7 +55,42 @@ def test_no_nan_skips_gap_fill():
     assert stub.gap_fill_calls == [], "NaN이 없으면 재조회를 시도하면 안 됨"
 
 
+def _ohlcv(dates, closes):
+    return pd.DataFrame({"Open": closes, "High": closes, "Low": closes, "Close": closes, "Volume": [1000] * len(closes)},
+                        index=pd.to_datetime(dates))
+
+
+def _momentum(gap_fill):
+    days = pd.bdate_range(end="2026-12-30", periods=60)
+    stub = _StubTicker(_ohlcv(days, [100.0] * 59 + [float("nan")]), gap_fill)
+    stub.info, stub.income_stmt = {}, None
+    item = {"symbol": "NVDA", "status": "WATCH", "name_ko": "엔비디아", "domain": "nvidia.com",
+            "moat_score": 5, "metrics": {"price": 90.0}}
+    with patch.object(fetch_momentum.yf, "Ticker", return_value=stub):
+        return item, fetch_momentum.process_symbol(item, "GREEN")
+
+
+def test_momentum_nan_tail_is_gap_filled():
+    # 2026-12-30·31 배치: 전 종목 가격이 null로 저장된 사고
+    _, (updated, ind) = _momentum(_ohlcv(["2026-12-30"], [95.0]))
+    assert updated["metrics"]["price"] == 95.0 and ind["price"] == 95.0
+
+
+def test_momentum_keeps_previous_item_when_gap_fill_fails():
+    item, (updated, ind) = _momentum(_ohlcv([], []))
+    assert updated == item and ind is None
+
+
+def test_hedge_nan_tail_is_gap_filled():
+    wide = _df(["2026-12-29", "2026-12-30"], [79.45, float("nan")])
+    with patch.object(fetch_eod.yf, "Ticker", return_value=_StubTicker(wide, _df(["2026-12-30"], [79.17]))):
+        assert fetch_eod.fetch_hedge_prices() == {t: 79.17 for t in fetch_eod.HEDGE_TICKERS}
+
+
 if __name__ == "__main__":
     test_nan_tail_is_replaced_by_gap_fill()
     test_no_nan_skips_gap_fill()
+    test_momentum_nan_tail_is_gap_filled()
+    test_momentum_keeps_previous_item_when_gap_fill_fails()
+    test_hedge_nan_tail_is_gap_filled()
     print("OK — fetch_history NaN gap-fill passed")
