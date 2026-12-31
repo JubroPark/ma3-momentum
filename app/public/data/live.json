@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-31T21:42:37Z",
-  "update_time": "06:42 KST",
+  "as_of": "2026-12-31T22:28:39Z",
+  "update_time": "07:28 KST",
   "quote_dates": {
     "^IXIC": "2026-12-31",
     "^GSPC": "2026-12-31",
@@ -63,11 +63,11 @@
     "intra_low": 323.2
   },
   "rank2": {
-    "ticker": "MSFT",
-    "price": 457.31,
-    "change_pct": -1.05,
-    "ath": 555.8,
-    "intra_low": 418.67
+    "ticker": "GOOGL",
+    "price": 281.25,
+    "change_pct": -0.28,
+    "ath": 402.62,
+    "intra_low": 259.0
   },
   "qqq": {
     "price": 662.52,
@@ -85,11 +85,11 @@
     "AAPL": {
       "change_pct": -0.78
     },
-    "MSFT": {
-      "change_pct": -1.05
-    },
     "GOOGL": {
       "change_pct": -0.28
+    },
+    "MSFT": {
+      "change_pct": -1.05
     },
     "NVDA": {
       "change_pct": -1.33
@@ -130,17 +130,17 @@
     "005930.KS": {
       "change_pct": -2.76
     },
-    "V": {
-      "change_pct": -2.0
-    },
     "JPM": {
       "change_pct": -0.95
     },
-    "MU": {
-      "change_pct": -2.61
+    "V": {
+      "change_pct": -2.0
     },
     "AMD": {
       "change_pct": -1.41
+    },
+    "MU": {
+      "change_pct": -2.61
     },
     "XOM": {
       "change_pct": 1.19
@@ -161,7 +161,7 @@
   "live_market": {
     "vix": 17.69,
     "vix_chg": 5.17,
-    "usd_krw": 1330.9,
+    "usd_krw": 1331.0,
     "usd_krw_chg": 0.03,
     "fear_greed": 41
   }
