@@ -12,8 +12,8 @@
   },
   "leader_status": {
     "rank1_ticker": "AAPL",
-    "rank2_ticker": "MSFT",
-    "gap_pct": 30.5,
+    "rank2_ticker": "GOOGL",
+    "gap_pct": 30.4,
     "overtake_detected": false,
     "gap_within_10pct": false,
     "rank2_ever_rank1": false
@@ -70,28 +70,28 @@
       "label": "1등주 전고 돌파",
       "met": false,
       "grade": "강",
-      "detail": "-5.2%"
+      "detail": "-5.9%"
     },
     {
       "id": 4,
       "label": "나스닥 전고 돌파",
       "met": false,
       "grade": "강",
-      "detail": "-10.4%"
+      "detail": "-11.3%"
     },
     {
       "id": 5,
       "label": "2구간 V자(+10%)",
       "met": false,
       "grade": "중",
-      "detail": "+7.0% (필요: +10%)"
+      "detail": "+6.0% (필요: +10%)"
     },
     {
       "id": 6,
       "label": "긴급 올인(-30%)",
       "met": false,
       "grade": "강",
-      "detail": "-10.4% (기준: -30%)"
+      "detail": "-11.3% (기준: -30%)"
     }
   ],
   "additional_buy": {
@@ -161,8 +161,8 @@
   },
   "released_date": "2026-11-27",
   "eod_close": {
-    "nvda": 339.98,
-    "qqq": 669.63,
-    "rank2": 462.17
+    "nvda": 337.33,
+    "qqq": 662.52,
+    "rank2": 281.25
   }
 }
