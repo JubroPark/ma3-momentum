@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "regime": "RED",
   "items": [
     {
@@ -3888,14 +3888,11 @@
       "name": "Marex Group Limited",
       "name_ko": "마렉스 그룹",
       "domain": "marex.com",
-      "status": "TRIM",
+      "status": "EXIT",
       "moat_score": 2.35,
       "avg_price": null,
-      "weight": 0.175,
-      "deployed_tranches": [
-        1,
-        2
-      ],
+      "weight": 0.0,
+      "deployed_tranches": [],
       "recent_high": 78.27,
       "trailing_stop_line": 61.71,
       "horizontal_support": 49.84,
@@ -3926,9 +3923,9 @@
           false
         ]
       },
-      "next_action": "TRIM_HALF",
-      "reason": "트레일링 스탑 터치 (60.84 ≤ 61.71)",
-      "weight_note": "트레일링 스탑 근접 — 비중 절반 축소 (dist -1.4%)"
+      "next_action": "EXIT",
+      "reason": "2차 스탑 터치 — 청산",
+      "weight_note": ""
     },
     {
       "symbol": "A",
